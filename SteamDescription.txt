@@ -26,4 +26,4 @@ Translated from the mod's English text, with the Korean original checked for nam
 [/list]
 I made this because I wanted Weazel Mode in my game and no Chinese translation existed yet. If anyone would like to take over the translation, you are welcome to.
 [hr][/hr]
-This translation was made with the help of AI tools (Claude Code). Translation files are included in the Languages folder and on [url=https://github.com/ifchen0/WeazelModeChineseTraditional]GitHub[/url] for review.
+This translation was made with the help of AI tools (Claude Code). Translation files are included in the Languages folder for review.
