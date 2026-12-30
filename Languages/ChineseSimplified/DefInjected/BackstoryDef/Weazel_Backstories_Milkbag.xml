@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Weazel Demoted Unit -->
+  <Weazel_Demoted.title>鼬族降级个体</Weazel_Demoted.title>
+  <!-- EN: Demoted -->
+  <Weazel_Demoted.titleShort>降级者</Weazel_Demoted.titleShort>
+  <!-- EN: In Weazel society, becoming a milkbag can also be a punishment. After a serious offense at a young age, [PAWN_nameDef] was injected with the milkbag factor, and a few days later a barcode pattern surfaced on her body on its own. Every time she sees it, she remembers what she lost. -->
+  <Weazel_Demoted.description>在鼬族社会里，成为奶袋也可能是一种惩罚。[PAWN_nameDef]年幼时犯下重罪，被注射了奶袋因子，几天后身上便自行浮现出条形码纹路。每次看到它，她就会想起自己失去的东西。</Weazel_Demoted.description>
+  <!-- EN: Weazel Display Sample -->
+  <Weazel_Sample.title>鼬族展示样品</Weazel_Sample.title>
+  <!-- EN: Sample -->
+  <Weazel_Sample.titleShort>样品</Weazel_Sample.titleShort>
+  <!-- EN: [PAWN_nameDef] sat on a display stand as a sample for buyers. That is where she learned the right tilt of the head and the right way to smile. -->
+  <Weazel_Sample.description>[PAWN_nameDef]曾作为样品，坐在展示台上供买家观看。头该怎么歪、笑容该怎么摆，她都是在那里学会的。</Weazel_Sample.description>
+  <!-- EN: Weazel Kitchen Apprentice -->
+  <Weazel_KitchenApprentice.title>鼬族厨房学徒</Weazel_KitchenApprentice.title>
+  <!-- EN: Kitchen Apprentice -->
+  <Weazel_KitchenApprentice.titleShort>厨房学徒</Weazel_KitchenApprentice.titleShort>
+  <!-- EN: A milkbag must know how to feed her owner before she is sold. [PAWN_nameDef] grew up in the factory kitchen holding a ladle, which always fit her hand better than a knife. -->
+  <Weazel_KitchenApprentice.description>奶袋在被卖掉之前，必须先学会怎么喂饱主人。[PAWN_nameDef]在工厂厨房里拿着汤勺长大，比起刀子，汤勺总是更合她的手。</Weazel_KitchenApprentice.description>
+  <!-- EN: Weazel Garden Duty -->
+  <Weazel_GardenDuty.title>鼬族菜园值日生</Weazel_GardenDuty.title>
+  <!-- EN: Garden Duty -->
+  <Weazel_GardenDuty.titleShort>菜园值日生</Weazel_GardenDuty.titleShort>
+  <!-- EN: [PAWN_nameDef] tended the hydroponic garden in a corner of the factory. While other Weazels were at the firing range, she spent her days watering sprouts. -->
+  <Weazel_GardenDuty.description>[PAWN_nameDef]负责照料工厂角落的水耕菜园。其他鼬族待在靶场的时候，她整天都在替嫩芽浇水。</Weazel_GardenDuty.description>
+  <!-- EN: Weazel Etiquette Trainee -->
+  <Weazel_EtiquetteTrainee.title>鼬族礼仪训练生</Weazel_EtiquetteTrainee.title>
+  <!-- EN: Etiquette Trainee -->
+  <Weazel_EtiquetteTrainee.titleShort>礼仪训练生</Weazel_EtiquetteTrainee.titleShort>
+  <!-- EN: A good milkbag is known by her manners. [PAWN_nameDef] was drilled on everything: how to address an owner, how deeply to bow, how quickly to answer. -->
+  <Weazel_EtiquetteTrainee.description>好的奶袋看礼仪就知道。[PAWN_nameDef]接受了全套训练：该怎么称呼主人、鞠躬该弯多低、回话该有多快。</Weazel_EtiquetteTrainee.description>
+  <!-- EN: Weazel Obedience Trainee -->
+  <Weazel_ObedienceTrainee.title>鼬族服从训练生</Weazel_ObedienceTrainee.title>
+  <!-- EN: Obedience Trainee -->
+  <Weazel_ObedienceTrainee.titleShort>服从训练生</Weazel_ObedienceTrainee.titleShort>
+  <!-- EN: The first thing a milkbag learns is how to wait for orders. [PAWN_nameDef] was trained to sit quietly for hours until someone called her name. -->
+  <Weazel_ObedienceTrainee.description>奶袋学的第一件事，就是怎么等待命令。[PAWN_nameDef]被训练得能安静坐上好几个小时，直到有人叫她的名字。</Weazel_ObedienceTrainee.description>
+  <!-- EN: Weazel Returned Unit -->
+  <Weazel_Returned.title>鼬族退货个体</Weazel_Returned.title>
+  <!-- EN: Returned -->
+  <Weazel_Returned.titleShort>退货品</Weazel_Returned.titleShort>
+  <!-- EN: [PAWN_nameDef] was sold once and sent back to the factory. No one told her why, and she has been quieter around strangers ever since. -->
+  <Weazel_Returned.description>[PAWN_nameDef]被卖出去过一次，又被退回了工厂。没有人告诉她原因，从那之后，她在陌生人身边就变得更安静了。</Weazel_Returned.description>
+  <!-- EN: Weazel Sewing Room Kid -->
+  <Weazel_SewingRoomKid.title>鼬族缝纫室小孩</Weazel_SewingRoomKid.title>
+  <!-- EN: Sewing Kid -->
+  <Weazel_SewingRoomKid.titleShort>缝纫小孩</Weazel_SewingRoomKid.titleShort>
+  <!-- EN: [PAWN_nameDef] grew up sorting scraps of essence silk in the sewing room. Her small hands were just right for handling a needle. -->
+  <Weazel_SewingRoomKid.description>[PAWN_nameDef]在缝纫室里分拣精华丝绸的碎布长大。她那双小手，拿起针来正合适。</Weazel_SewingRoomKid.description>
+  <!-- EN: Weazel Singing Product -->
+  <Weazel_SingingProduct.title>鼬族会唱歌的商品</Weazel_SingingProduct.title>
+  <!-- EN: Singing Product -->
+  <Weazel_SingingProduct.titleShort>会唱歌的商品</Weazel_SingingProduct.titleShort>
+  <!-- EN: A milkbag with a sweet voice fetches a higher price. [PAWN_nameDef] learned to sing for buyers, and every song ended with a price tag instead of applause. -->
+  <Weazel_SingingProduct.description>声音甜美的奶袋能卖到更高的价钱。[PAWN_nameDef]学会了为买家唱歌，而每首歌结束时，等着她的不是掌声，而是标价。</Weazel_SingingProduct.description>
+  <!-- EN: Weazel Nurse Aide -->
+  <Weazel_NurseAide.title>鼬族护理助手</Weazel_NurseAide.title>
+  <!-- EN: Nurse Aide -->
+  <Weazel_NurseAide.titleShort>护理助手</Weazel_NurseAide.titleShort>
+  <!-- EN: [PAWN_nameDef] helped in the infirmary, wrapping bandages and carrying water. The wounded Weazels looked down on her, but when they hurt, they called for her. -->
+  <Weazel_NurseAide.description>[PAWN_nameDef]在医务室里帮忙包扎、提水。受伤的鼬族瞧不起她，但痛起来的时候，喊的还是她。</Weazel_NurseAide.description>
+  <!-- EN: Weazel Cleaning Duty -->
+  <Weazel_CleaningDuty.title>鼬族清洁值日生</Weazel_CleaningDuty.title>
+  <!-- EN: Cleaning Duty -->
+  <Weazel_CleaningDuty.titleShort>清洁值日生</Weazel_CleaningDuty.titleShort>
+  <!-- EN: Milkbag quarters must always be spotless. [PAWN_nameDef] scrubbed floors and made beds without being told, and the habit has stuck with her. -->
+  <Weazel_CleaningDuty.description>奶袋的宿舍必须随时一尘不染。[PAWN_nameDef]不用人吩咐就会刷地板、铺床，这个习惯一直留在她身上。</Weazel_CleaningDuty.description>
+  <!-- EN: Weazel Combat Unfit -->
+  <Weazel_CombatUnfit.title>鼬族不适战斗</Weazel_CombatUnfit.title>
+  <!-- EN: Combat Unfit -->
+  <Weazel_CombatUnfit.titleShort>不适战斗</Weazel_CombatUnfit.titleShort>
+  <!-- EN: [PAWN_nameDef] dropped her gun at her very first shooting drill. Without a word, the instructor wrote 'milkbag' on her file. -->
+  <Weazel_CombatUnfit.description>[PAWN_nameDef]在第一次射击训练时就把枪掉在了地上。教官一句话也没说，就在她的档案上写下“奶袋”。</Weazel_CombatUnfit.description>
+  <!-- EN: Weazel Prime Grade -->
+  <Weazel_PrimeGrade.title>鼬族特级品</Weazel_PrimeGrade.title>
+  <!-- EN: Prime Grade -->
+  <Weazel_PrimeGrade.titleShort>特级品</Weazel_PrimeGrade.titleShort>
+  <!-- EN: A milkbag needs some meat on her to earn a good grade. [PAWN_nameDef] ate more than anyone to pass inspection, and her appetite never shrank afterward. -->
+  <Weazel_PrimeGrade.description>奶袋身上要有点肉，才能拿到好等级。[PAWN_nameDef]为了通过检查，吃得比谁都多，之后她的食量也再没变小过。</Weazel_PrimeGrade.description>
+  <!-- EN: Weazel Faulty Barcode -->
+  <Weazel_FaultyBarcode.title>鼬族瑕疵条形码</Weazel_FaultyBarcode.title>
+  <!-- EN: Faulty Barcode -->
+  <Weazel_FaultyBarcode.titleShort>瑕疵条形码</Weazel_FaultyBarcode.titleShort>
+  <!-- EN: The barcode pattern that surfaced on [PAWN_nameDef]'s body came out blurred from a misfired factor, and no scanner could read it. Unable to be sold, she stayed in the warehouse reading discarded manuals. -->
+  <Weazel_FaultyBarcode.description>因为因子作用失常，[PAWN_nameDef]身上浮现的条形码纹路一片模糊，没有任何扫描器读得出来。卖不出去的她就待在仓库里，读着被丢弃的说明书。</Weazel_FaultyBarcode.description>
+  <!-- EN: Weazel Playing House -->
+  <Weazel_PlayingHouse.title>鼬族过家家</Weazel_PlayingHouse.title>
+  <!-- EN: Playing House -->
+  <Weazel_PlayingHouse.titleShort>过家家</Weazel_PlayingHouse.titleShort>
+  <!-- EN: [PAWN_nameDef] played 'owner and milkbag' with the other milkbags. She always got the milkbag role, and she loved the game anyway. -->
+  <Weazel_PlayingHouse.description>[PAWN_nameDef]常和其他奶袋一起玩“主人与奶袋”的游戏。她每次都分到奶袋的角色，但她还是很喜欢这个游戏。</Weazel_PlayingHouse.description>
+  <!-- EN: Weazel Corner Coward -->
+  <Weazel_CornerCoward.title>鼬族角落的胆小鬼</Weazel_CornerCoward.title>
+  <!-- EN: Coward -->
+  <Weazel_CornerCoward.titleShort>胆小鬼</Weazel_CornerCoward.titleShort>
+  <!-- EN: Other Weazels bullied milkbags, calling them beasts. [PAWN_nameDef] always hid in a corner and learned to talk to potted plants instead of people. -->
+  <Weazel_CornerCoward.description>其他鼬族会欺负奶袋，叫她们畜生。[PAWN_nameDef]总是躲在角落，学会了跟盆栽说话，而不是跟人说话。</Weazel_CornerCoward.description>
+  <!-- EN: Weazel Quick Reader -->
+  <Weazel_QuickToRead.title>善于察言观色的鼬族</Weazel_QuickToRead.title>
+  <!-- EN: Quick Reader -->
+  <Weazel_QuickToRead.titleShort>善察言观色</Weazel_QuickToRead.titleShort>
+  <!-- EN: [PAWN_nameDef] could sense a bad mood before it turned. For a milkbag, that was both a talent and a way to survive. -->
+  <Weazel_QuickToRead.description>[PAWN_nameDef]能在别人发脾气之前就察觉到气氛不对。对奶袋来说，这既是天赋，也是生存之道。</Weazel_QuickToRead.description>
+  <!-- EN: Weazel Tea Server -->
+  <Weazel_TeaServer.title>鼬族奉茶员</Weazel_TeaServer.title>
+  <!-- EN: Tea Server -->
+  <Weazel_TeaServer.titleShort>奉茶员</Weazel_TeaServer.titleShort>
+  <!-- EN: [PAWN_nameDef] poured tea for high-ranking Weazels. Her small pride is that she never spilled a single cup. -->
+  <Weazel_TeaServer.description>[PAWN_nameDef]负责替高阶鼬族倒茶。她小小的骄傲，就是从来没有洒出过任何一杯。</Weazel_TeaServer.description>
+  <!-- EN: Weazel Treated as a Beast -->
+  <Weazel_TreatedAsBeast.title>被当成畜生的鼬族</Weazel_TreatedAsBeast.title>
+  <!-- EN: Beast -->
+  <Weazel_TreatedAsBeast.titleShort>畜生</Weazel_TreatedAsBeast.titleShort>
+  <!-- EN: Her own kind treated [PAWN_nameDef] like an animal. So she made friends with real animals, and they never looked down on her. -->
+  <Weazel_TreatedAsBeast.description>同族把[PAWN_nameDef]当成动物对待。于是她和真正的动物交了朋友，而它们从来没有瞧不起她。</Weazel_TreatedAsBeast.description>
+  <!-- EN: Weazel Bundled Sale -->
+  <Weazel_BundledSale.title>鼬族组合贩售品</Weazel_BundledSale.title>
+  <!-- EN: Bundled -->
+  <Weazel_BundledSale.titleShort>组合商品</Weazel_BundledSale.titleShort>
+  <!-- EN: [PAWN_nameDef] was meant to be sold as a set with another milkbag who shared her face. In that short time, they learned everything about looking after each other. -->
+  <Weazel_BundledSale.description>[PAWN_nameDef]原本要跟另一个长得一模一样的奶袋成套卖出。在那段短暂的时间里，她们学会了怎么互相照顾。</Weazel_BundledSale.description>
+  <!-- EN: Weazel Smiling Product -->
+  <Weazel_SmilingProduct.title>鼬族微笑的商品</Weazel_SmilingProduct.title>
+  <!-- EN: Smiling Product -->
+  <Weazel_SmilingProduct.titleShort>微笑的商品</Weazel_SmilingProduct.titleShort>
+  <!-- EN: [PAWN_nameDef] smiled no matter how she was treated. She knew smiling products sell better, but at some point she started smiling for real. -->
+  <Weazel_SmilingProduct.description>不管受到什么样的对待，[PAWN_nameDef]都会微笑。她知道会笑的商品比较好卖，但不知从什么时候开始，她是真的在笑了。</Weazel_SmilingProduct.description>
+  <!-- EN: Weazel Runaway Product -->
+  <Weazel_RunawayProduct.title>鼬族逃跑的商品</Weazel_RunawayProduct.title>
+  <!-- EN: Runaway -->
+  <Weazel_RunawayProduct.titleShort>逃跑者</Weazel_RunawayProduct.titleShort>
+  <!-- EN: [PAWN_nameDef] slipped out of the cargo hold while the transport was docked. It was a very un-milkbag thing to do, and the first decision she ever made for herself. -->
+  <Weazel_RunawayProduct.description>运输船靠港时，[PAWN_nameDef]溜出了货舱。这非常不像奶袋会做的事，也是她这辈子第一次为自己做决定。</Weazel_RunawayProduct.description>
+  <!-- EN: Weazel Ownerless Unit -->
+  <Weazel_Ownerless.title>鼬族无主个体</Weazel_Ownerless.title>
+  <!-- EN: Ownerless -->
+  <Weazel_Ownerless.titleShort>无主</Weazel_Ownerless.titleShort>
+  <!-- EN: The owner who bought [PAWN_nameDef] died not long after. With no one to care for her, she got by on her own, cooking her own meals and working her own field. -->
+  <Weazel_Ownerless.description>买下[PAWN_nameDef]的主人不久后就死了。没有人照顾她，她便自己煮饭、自己种田，独自过活。</Weazel_Ownerless.description>
+  <!-- EN: Weazel Big Sister -->
+  <Weazel_LittleSister.title>鼬族大姊姊</Weazel_LittleSister.title>
+  <!-- EN: Big Sister -->
+  <Weazel_LittleSister.titleShort>大姊姊</Weazel_LittleSister.titleShort>
+  <!-- EN: [PAWN_nameDef] was the first to wake among the milkbags of her cycle. Perhaps that is why washing and putting the late risers to bed always fell to her. -->
+  <Weazel_LittleSister.description>在同周期的奶袋当中，[PAWN_nameDef]是第一个醒来的。也许就是因为这样，帮晚醒的孩子们洗澡、哄她们睡觉的工作总是落在她身上。</Weazel_LittleSister.description>
+  <!-- EN: Weazel Housekeeper -->
+  <Weazel_Housekeeper.title>鼬族管家</Weazel_Housekeeper.title>
+  <!-- EN: Housekeeper -->
+  <Weazel_Housekeeper.titleShort>管家</Weazel_Housekeeper.titleShort>
+  <!-- EN: [PAWN_nameDef] was sold to a rim colony as a housekeeper. Every meal and every garden bed in that house passed through her hands. -->
+  <Weazel_Housekeeper.description>[PAWN_nameDef]被卖到边缘的殖民地当管家。那个家的每一顿饭、每一块花圃，都经过她的手。</Weazel_Housekeeper.description>
+  <!-- EN: Weazel Companion -->
+  <Weazel_Companion.title>鼬族伴侣</Weazel_Companion.title>
+  <!-- EN: Companion -->
+  <Weazel_Companion.titleShort>伴侣</Weazel_Companion.titleShort>
+  <!-- EN: [PAWN_nameDef] was sold to a lonely colonist as company. Her job was to listen until her owner fell asleep. -->
+  <Weazel_Companion.description>[PAWN_nameDef]被卖给一个寂寞的殖民者作伴。她的工作就是听主人说话，直到主人睡着。</Weazel_Companion.description>
+  <!-- EN: Weazel Nanny -->
+  <Weazel_Nanny.title>鼬族保姆</Weazel_Nanny.title>
+  <!-- EN: Nanny -->
+  <Weazel_Nanny.titleShort>保姆</Weazel_Nanny.titleShort>
+  <!-- EN: There are never enough hands to look after newborn Weazels. As a nanny, [PAWN_nameDef] fed and soothed countless Weazel babies, and they grew up to call her a beast. -->
+  <Weazel_Nanny.description>照顾新生鼬族的人手永远不够。[PAWN_nameDef]当保姆时喂养、安抚过无数鼬族宝宝，而她们长大后却叫她畜生。</Weazel_Nanny.description>
+  <!-- EN: Weazel Trade Ship Crew -->
+  <Weazel_TradeShipCrew.title>鼬族贸易船船员</Weazel_TradeShipCrew.title>
+  <!-- EN: Ship Crew -->
+  <Weazel_TradeShipCrew.titleShort>船员</Weazel_TradeShipCrew.titleShort>
+  <!-- EN: [PAWN_nameDef] was sold as crew to a trade ship. Greeting guests, serving meals and stowing cargo, she passed through countless worlds. -->
+  <Weazel_TradeShipCrew.description>[PAWN_nameDef]被卖到贸易船上当船员。迎接客人、端送餐点、堆放货物，她就这样走过了无数个世界。</Weazel_TradeShipCrew.description>
+  <!-- EN: Weazel Farm Hand -->
+  <Weazel_FarmHand.title>鼬族农场工人</Weazel_FarmHand.title>
+  <!-- EN: Farm Hand -->
+  <Weazel_FarmHand.titleShort>农场工人</Weazel_FarmHand.titleShort>
+  <!-- EN: [PAWN_nameDef] worked a wide farm from sunrise to sunset. Days that smelled of soil were the most peaceful she knew. -->
+  <Weazel_FarmHand.description>[PAWN_nameDef]在广大的农场里从日出工作到日落。那些满是泥土气味的日子，是她所知最平静的时光。</Weazel_FarmHand.description>
+  <!-- EN: Weazel Rancher -->
+  <Weazel_Rancher.title>鼬族牧场工人</Weazel_Rancher.title>
+  <!-- EN: Rancher -->
+  <Weazel_Rancher.titleShort>牧场工人</Weazel_Rancher.titleShort>
+  <!-- EN: [PAWN_nameDef] looked after a ranch's livestock. Other Weazels laughed at livestock tending livestock, but the animals followed her gladly. -->
+  <Weazel_Rancher.description>[PAWN_nameDef]负责照顾牧场里的牲畜。其他鼬族嘲笑这是家畜在养家畜，但动物们都很乐意跟着她。</Weazel_Rancher.description>
+  <!-- EN: Weazel Seamstress -->
+  <Weazel_Seamstress.title>鼬族裁缝师</Weazel_Seamstress.title>
+  <!-- EN: Seamstress -->
+  <Weazel_Seamstress.titleShort>裁缝师</Weazel_Seamstress.titleShort>
+  <!-- EN: [PAWN_nameDef] sewed clothes for high-ranking Weazels. A good share of the stitching on the officers' prized bodysuits is her work. -->
+  <Weazel_Seamstress.description>[PAWN_nameDef]替高阶鼬族缝制衣服。军官们引以为傲的紧身衣，有不少针脚都出自她的手。</Weazel_Seamstress.description>
+  <!-- EN: Weazel Banquet Attendant -->
+  <Weazel_BanquetAttendant.title>鼬族宴会侍者</Weazel_BanquetAttendant.title>
+  <!-- EN: Attendant -->
+  <Weazel_BanquetAttendant.titleShort>侍者</Weazel_BanquetAttendant.titleShort>
+  <!-- EN: [PAWN_nameDef] poured drinks and greeted guests at banquets. She knows better than anyone whose glass to fill first. -->
+  <Weazel_BanquetAttendant.description>[PAWN_nameDef]在宴会上斟酒、招呼宾客。该先替谁斟酒，她比任何人都清楚。</Weazel_BanquetAttendant.description>
+  <!-- EN: Weazel Officer's Property -->
+  <Weazel_OfficersProperty.title>鼬族军官的所有物</Weazel_OfficersProperty.title>
+  <!-- EN: Property -->
+  <Weazel_OfficersProperty.titleShort>所有物</Weazel_OfficersProperty.titleShort>
+  <!-- EN: [PAWN_nameDef] belonged to a Pure Snow officer. The officer kept her close and cherished her like an ornament, but never once called her by name. -->
+  <Weazel_OfficersProperty.description>[PAWN_nameDef]曾属于一名纯雪军官。那名军官把她留在身边，像对待装饰品一样珍惜她，却从来没有叫过她的名字。</Weazel_OfficersProperty.description>
+  <!-- EN: Weazel Thrice Returned -->
+  <Weazel_ThriceReturned.title>鼬族三度退货</Weazel_ThriceReturned.title>
+  <!-- EN: Thrice Returned -->
+  <Weazel_ThriceReturned.titleShort>三度退货</Weazel_ThriceReturned.titleShort>
+  <!-- EN: [PAWN_nameDef] was sold three times and sent back three times. Along the way she got better at her work than anyone, and forgot how to trust. -->
+  <Weazel_ThriceReturned.description>[PAWN_nameDef]被卖掉了三次，也被退回了三次。在这过程中，她的工作做得比谁都好，却忘了怎么去信任别人。</Weazel_ThriceReturned.description>
+  <!-- EN: Weazel Field Cook -->
+  <Weazel_FieldCook.title>鼬族野战厨师</Weazel_FieldCook.title>
+  <!-- EN: Field Cook -->
+  <Weazel_FieldCook.titleShort>野战厨师</Weazel_FieldCook.titleShort>
+  <!-- EN: Even raiders have to eat. [PAWN_nameDef] followed the raid party and kept the soup going under shellfire, and the survivors always came looking for it first. -->
+  <Weazel_FieldCook.description>就算是掠夺者也得吃饭。[PAWN_nameDef]跟着掠夺队行动，在炮火下也让汤一直滚着，而幸存者回来时总是先来找她的汤。</Weazel_FieldCook.description>
+  <!-- EN: Weazel Milk Vendor -->
+  <Weazel_MilkVendor.title>鼬族鲜奶小贩</Weazel_MilkVendor.title>
+  <!-- EN: Milk Vendor -->
+  <Weazel_MilkVendor.titleShort>鲜奶小贩</Weazel_MilkVendor.titleShort>
+  <!-- EN: [PAWN_nameDef] bottled her own milk and sold it herself. Word of a milkbag running her own business drew crowds, and her haggling improved fast. -->
+  <Weazel_MilkVendor.description>[PAWN_nameDef]把自己的奶装瓶，自己拿去卖。奶袋自己做生意的消息引来了人潮，她杀价的本事也突飞猛进。</Weazel_MilkVendor.description>
+  <!-- EN: Weazel Penned Unit -->
+  <Weazel_PennedUnit.title>鼬族圈养个体</Weazel_PennedUnit.title>
+  <!-- EN: Penned -->
+  <Weazel_PennedUnit.titleShort>圈养</Weazel_PennedUnit.titleShort>
+  <!-- EN: For a while, [PAWN_nameDef] lived in the same pen as real livestock. What she learned there was that beasts are far kinder than Weazels. -->
+  <Weazel_PennedUnit.description>[PAWN_nameDef]曾有一段时间跟真正的家畜住在同一个围栏里。她在那里学到，畜生比鼬族善良得多。</Weazel_PennedUnit.description>
+  <!-- EN: Weazel Nurse -->
+  <Weazel_Nurse.title>鼬族护士</Weazel_Nurse.title>
+  <!-- EN: Nurse -->
+  <Weazel_Nurse.titleShort>护士</Weazel_Nurse.titleShort>
+  <!-- EN: [PAWN_nameDef] worked as a nurse in a colony's infirmary. Her patients long remembered her gentle hands and her clumsy jokes. -->
+  <Weazel_Nurse.description>[PAWN_nameDef]在殖民地的医务室当护士。病患们很久以后都还记得她温柔的双手，和她笨拙的笑话。</Weazel_Nurse.description>
+  <!-- EN: Weazel Escaped Product -->
+  <Weazel_EscapedProduct.title>鼬族逃脱的商品</Weazel_EscapedProduct.title>
+  <!-- EN: Escaped -->
+  <Weazel_EscapedProduct.titleShort>逃脱者</Weazel_EscapedProduct.titleShort>
+  <!-- EN: [PAWN_nameDef] ran from her owner and survived on her own. They say milkbags can't fight, but she forced herself to learn just to stay alive. -->
+  <Weazel_EscapedProduct.description>[PAWN_nameDef]逃离主人，靠自己活了下来。人们说奶袋不会战斗，但她为了活命，硬是逼自己学会了。</Weazel_EscapedProduct.description>
+  <!-- EN: Weazel Singing Milkbag -->
+  <Weazel_SingingMilkbag.title>鼬族歌唱奶袋</Weazel_SingingMilkbag.title>
+  <!-- EN: Singer -->
+  <Weazel_SingingMilkbag.titleShort>歌手</Weazel_SingingMilkbag.titleShort>
+  <!-- EN: [PAWN_nameDef]'s singing was famous enough that her owner invited guests just to show it off. Only while singing could she forget she was a product. -->
+  <Weazel_SingingMilkbag.description>[PAWN_nameDef]的歌声出名到主人会特地邀请宾客来炫耀。只有在唱歌的时候，她才能忘记自己是商品。</Weazel_SingingMilkbag.description>
+  <!-- EN: Weazel Masterless Unit -->
+  <Weazel_Masterless.title>失去主人的鼬族</Weazel_Masterless.title>
+  <!-- EN: Masterless -->
+  <Weazel_Masterless.titleShort>失主者</Weazel_Masterless.titleShort>
+  <!-- EN: After her owner died, [PAWN_nameDef] kept the house alone, though no one ever came. The longer she went uncared for, the darker her face grew. -->
+  <Weazel_Masterless.description>主人死后，[PAWN_nameDef]独自守着那个家，却从来没有人来过。没有人照顾的日子越久，她的脸色就越阴沉。</Weazel_Masterless.description>
+  <!-- EN: Weazel Gardener -->
+  <Weazel_Gardener.title>鼬族园丁</Weazel_Gardener.title>
+  <!-- EN: Gardener -->
+  <Weazel_Gardener.titleShort>园丁</Weazel_Gardener.titleShort>
+  <!-- EN: [PAWN_nameDef] tended a high-ranking Weazel's garden. That garden was the only thing she ever made that earned praise. -->
+  <Weazel_Gardener.description>[PAWN_nameDef]负责照料一位高阶鼬族的花园。那座花园，是她这辈子做过唯一受到称赞的东西。</Weazel_Gardener.description>
+  <!-- EN: Weazel Head Maid -->
+  <Weazel_HeadMaid.title>鼬族女仆长</Weazel_HeadMaid.title>
+  <!-- EN: Head Maid -->
+  <Weazel_HeadMaid.titleShort>女仆长</Weazel_HeadMaid.titleShort>
+  <!-- EN: [PAWN_nameDef] was head maid over a staff of milkbags. Teaching them their work, she felt for the first time what it was like to lead. -->
+  <Weazel_HeadMaid.description>[PAWN_nameDef]是女仆长，手下带着一群奶袋。在教她们工作的时候，她第一次体会到带领别人是什么感觉。</Weazel_HeadMaid.description>
+  <!-- EN: Weazel Freed Milkbag -->
+  <Weazel_FreedMilkbag.title>鼬族获得自由的奶袋</Weazel_FreedMilkbag.title>
+  <!-- EN: Freed -->
+  <Weazel_FreedMilkbag.titleShort>自由之身</Weazel_FreedMilkbag.titleShort>
+  <!-- EN: Before leaving, [PAWN_nameDef]'s owner set her free. The first thing she did with her freedom was learn to read. -->
+  <Weazel_FreedMilkbag.description>[PAWN_nameDef]的主人在离开之前，还给了她自由。她得到自由后做的第一件事，就是学认字。</Weazel_FreedMilkbag.description>
+  <!-- EN: Weazel Living Currency -->
+  <Weazel_Currency.title>鼬族活货币</Weazel_Currency.title>
+  <!-- EN: Currency -->
+  <Weazel_Currency.titleShort>货币</Weazel_Currency.titleShort>
+  <!-- EN: In trades between Weazel bands, milkbags often change hands like currency. Passed from band to band, [PAWN_nameDef] learned to fit in anywhere. -->
+  <Weazel_Currency.description>鼬族团体之间交易时，奶袋常像货币一样转手。[PAWN_nameDef]在一个又一个团体之间流转，学会了怎么融入任何地方。</Weazel_Currency.description>
+  <!-- EN: Weazel Prisoner Attendant -->
+  <Weazel_PrisonerAttendant.title>鼬族囚犯照护员</Weazel_PrisonerAttendant.title>
+  <!-- EN: Prisoner Attendant -->
+  <Weazel_PrisonerAttendant.titleShort>囚犯照护员</Weazel_PrisonerAttendant.titleShort>
+  <!-- EN: [PAWN_nameDef] fed the prisoners on the essence farm and tended their wounds. Of all the Weazels, she was the only one they weren't afraid of. -->
+  <Weazel_PrisonerAttendant.description>[PAWN_nameDef]在精华畜养场喂囚犯吃饭、替他们处理伤口。在所有鼬族当中，她是唯一不会让他们害怕的一个。</Weazel_PrisonerAttendant.description>
+  <!-- EN: Weazel Model Milkbag -->
+  <Weazel_ModelMilkbag.title>鼬族模范奶袋</Weazel_ModelMilkbag.title>
+  <!-- EN: Model Milkbag -->
+  <Weazel_ModelMilkbag.titleShort>模范奶袋</Weazel_ModelMilkbag.titleShort>
+  <!-- EN: [PAWN_nameDef] was the factory's showcase model milkbag. She never once complained, and never once raised a hand against anyone. -->
+  <Weazel_ModelMilkbag.description>[PAWN_nameDef]是工厂用来展示的模范奶袋。她从来没有抱怨过，也从来没有对任何人动过手。</Weazel_ModelMilkbag.description>
+  <!-- EN: Weazel Auction Regular -->
+  <Weazel_AuctionRegular.title>鼬族拍卖常客</Weazel_AuctionRegular.title>
+  <!-- EN: Auction Regular -->
+  <Weazel_AuctionRegular.titleShort>拍卖常客</Weazel_AuctionRegular.titleShort>
+  <!-- EN: [PAWN_nameDef] has been put up for auction many times. By now she even knows which spotlight to stand under to push the price up. -->
+  <Weazel_AuctionRegular.description>[PAWN_nameDef]被送上拍卖台很多次了。如今她甚至知道该站在哪盏聚光灯下，才能把价格擡高。</Weazel_AuctionRegular.description>
+  <!-- EN: Weazel Defiant Milkbag -->
+  <Weazel_DefiantMilkbag.title>鼬族叛逆奶袋</Weazel_DefiantMilkbag.title>
+  <!-- EN: Defiant -->
+  <Weazel_DefiantMilkbag.titleShort>叛逆</Weazel_DefiantMilkbag.titleShort>
+  <!-- EN: Imprinted obedience doesn't take with every milkbag. [PAWN_nameDef] was punished again and again for refusing orders, and she never bowed her head. -->
+  <Weazel_DefiantMilkbag.description>烙印在体内的服从，并不是对每个奶袋都有效。[PAWN_nameDef]一次又一次因为拒绝命令而受罚，却从来没有低过头。</Weazel_DefiantMilkbag.description>
+</LanguageData>

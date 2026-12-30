@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Is anyone there? ...Any Weazels? | It's okay... they'll be back soon... soon... | Where did everyone go... leaving me behind... | I hate being alone... I said I hate being alone... -->
+  <Weazel_SelfTalk_Normal.lines>
+    <li>有人在吗？……有鼬族在吗？</li>
+    <li>没事的……她们很快就会回来……很快……</li>
+    <li>大家都去哪里了……丢下我一个……</li>
+    <li>我讨厌一个人……我说了我讨厌一个人……</li>
+  </Weazel_SelfTalk_Normal.lines>
+  <!-- EN: Hmph... even worthless ones are better than nobody... | Leaving me alone... how dare they... | An elite is fine alone... I have to be fine... | Anyone... is there not a single Weazel to kneel before me...? -->
+  <Weazel_SelfTalk_PureSnow.lines>
+    <li>哼……就算是没用的家伙，也总比没人好……</li>
+    <li>竟敢丢下我一个人……好大的胆子……</li>
+    <li>精英就算一个人也没问题……我必须没问题……</li>
+    <li>谁都好……就没有一个鼬族能跪在我面前吗……？</li>
+  </Weazel_SelfTalk_PureSnow.lines>
+  <!-- EN: Master... where are you...? | Milking... is nobody going to milk me...? | Was I abandoned...? Did they abandon me...? | I'll be good... so please come get me... -->
+  <Weazel_SelfTalk_Milkbag.lines>
+    <li>主人……您在哪里……？</li>
+    <li>挤奶……没有人要帮我挤奶吗……？</li>
+    <li>我被抛弃了吗……？她们抛弃我了吗……？</li>
+    <li>我会乖乖的……所以请来接我……</li>
+  </Weazel_SelfTalk_Milkbag.lines>
+</LanguageData>

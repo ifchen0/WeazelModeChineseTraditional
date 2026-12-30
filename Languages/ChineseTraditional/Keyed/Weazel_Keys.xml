@@ -236,4 +236,12 @@
   <Weazel_Wiretap_BossLabel>發現通緝頭目</Weazel_Wiretap_BossLabel>
   <!-- EN: {PAWN_labelShort}, the wanted target uncovered by the wiretap, is guarding this place. They carry a powerful weapon, so be careful. If downed, they can be captured. -->
   <Weazel_Wiretap_BossText>竊聽查到的通緝目標{PAWN_labelShort}正守在這裡。對方持有強力武器，務必小心。擊倒後可以將其俘虜。</Weazel_Wiretap_BossText>
+  <!-- EN: {0} muttered to themself: "{1}" -->
+  <Weazel_SelfTalkLog>{0}自言自語：「{1}」</Weazel_SelfTalkLog>
+  <!-- EN: Pursuers -->
+  <Weazel_Escape_RaidLabel>追兵</Weazel_Escape_RaidLabel>
+  <!-- EN: The XCC Raiding Battalion has tracked down you and the runaway Milkbags. They have come to take back their stolen goods and take revenge on you. -->
+  <Weazel_Escape_RaidText>XCC掠奪大隊追蹤到了你和逃跑的奶袋。她們要來奪回被偷走的貨物，並向你報仇。</Weazel_Escape_RaidText>
+  <!-- EN: The merchant lines up Weazels with barcode patterns and says, "They eat well, do as they're told, and can be milked every day. No returns." -->
+  <Weazel_MilkbagCaravanArrival>商人讓身上帶有條碼紋路的鼬族排成一列，說道：「她們吃得好、聽話，而且每天都能擠奶。恕不退貨。」</Weazel_MilkbagCaravanArrival>
 </LanguageData>

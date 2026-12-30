@@ -20,4 +20,8 @@
   <Orbital_Weazel_MercenaryMerchant.label>鼬族傭兵商船</Orbital_Weazel_MercenaryMerchant.label>
   <!-- EN: Weazel slaver ship -->
   <Orbital_Weazel_SlaveMerchant.label>鼬族奴隸商船</Orbital_Weazel_SlaveMerchant.label>
+  <!-- EN: Weazel Milkbag Caravan -->
+  <Caravan_Weazel_MilkbagMerchant.label>鼬族奶袋商隊</Caravan_Weazel_MilkbagMerchant.label>
+  <!-- EN: Weazel Milkbag ship -->
+  <Orbital_Weazel_MilkbagMerchant.label>鼬族奶袋商船</Orbital_Weazel_MilkbagMerchant.label>
 </LanguageData>

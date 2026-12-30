@@ -276,4 +276,388 @@
   <Weazel_Submissive.titleShort>順從者</Weazel_Submissive.titleShort>
   <!-- EN: Occasionally, an isolated Weazel falls into the hands of other races. Regardless of how the Weazels themselves might feel about it, they are highly sought after in the underworld and used in a variety of ways. [PAWN_nameDef] has firsthand experience being used for such entertainment. -->
   <Weazel_Submissive.description>偶爾會有落單的鼬族落入其他種族手中。不管鼬族自己怎麼看待這件事，她們在地下世界非常搶手，被用在各種用途上。[PAWN_nameDef]就親身經歷過被拿來當作這種娛樂。</Weazel_Submissive.description>
+  <!-- EN: Weazel Vat Tender -->
+  <Weazel_VatTender.title>鼬族培養艙看護員</Weazel_VatTender.title>
+  <!-- EN: Vat Tender -->
+  <Weazel_VatTender.titleShort>培養艙看護</Weazel_VatTender.titleShort>
+  <!-- EN: Newly cloned Weazels wait in growth vats until their bodies mature. [PAWN_nameDef] changed the nutrient fluid, logged the readings, and was even tasked with clearing away the units that never woke up. -->
+  <Weazel_VatTender.description>剛複製出來的鼬族會在培養艙裡等待身體成熟。[PAWN_nameDef]負責更換營養液、記錄數值，甚至還被派去清理那些再也沒有醒來的個體。</Weazel_VatTender.description>
+  <!-- EN: Weazel Rejected Unit -->
+  <Weazel_RejectedUnit.title>鼬族淘汰個體</Weazel_RejectedUnit.title>
+  <!-- EN: Rejected Unit -->
+  <Weazel_RejectedUnit.titleShort>淘汰品</Weazel_RejectedUnit.titleShort>
+  <!-- EN: Weazels fresh out of the factory are inspected and judged for their usefulness. Falling short of the standard, [PAWN_nameDef] was put on the disposal list, but she survived by hiding in a corner of the hydroponics farm. -->
+  <Weazel_RejectedUnit.description>剛出廠的鼬族都要接受檢查，評定有沒有用處。[PAWN_nameDef]因為未達標準而被列入報廢名單，但她躲在水耕農場的角落，活了下來。</Weazel_RejectedUnit.description>
+  <!-- EN: Weazel Loot Hauler -->
+  <Weazel_LootHauler.title>鼬族戰利品搬運工</Weazel_LootHauler.title>
+  <!-- EN: Loot Hauler -->
+  <Weazel_LootHauler.titleShort>搬運工</Weazel_LootHauler.titleShort>
+  <!-- EN: [PAWN_nameDef] tagged along with the loot collection team, hauling loads as big as she was. That is where she learned exactly what is worth taking. -->
+  <Weazel_LootHauler.description>[PAWN_nameDef]跟著戰利品回收隊四處跑，搬運跟自己一樣大的貨物。什麼東西值得拿走，她就是在那裡學得一清二楚的。</Weazel_LootHauler.description>
+  <!-- EN: Weazel Essence Taster -->
+  <Weazel_EssenceTaster.title>鼬族精華品鑑員</Weazel_EssenceTaster.title>
+  <!-- EN: Essence Taster -->
+  <Weazel_EssenceTaster.titleShort>品鑑員</Weazel_EssenceTaster.titleShort>
+  <!-- EN: Essence is graded by taste and smell. From a young age, [PAWN_nameDef] tasted essence and assigned its grade, and her tongue is still as precise as ever. -->
+  <Weazel_EssenceTaster.description>精華是靠味道和氣味來分級的。[PAWN_nameDef]從小就品嚐精華、評定等級，她的舌頭至今依然精準如昔。</Weazel_EssenceTaster.description>
+  <!-- EN: Weazel Serial Forger -->
+  <Weazel_SerialForger.title>鼬族序號偽造者</Weazel_SerialForger.title>
+  <!-- EN: Serial Forger -->
+  <Weazel_SerialForger.titleShort>序號偽造者</Weazel_SerialForger.titleShort>
+  <!-- EN: For a Weazel, her clone number is her identity. [PAWN_nameDef] rewrote hers to an earlier culture cycle and passed herself off as a higher unit. It worked for quite a while before she was caught. -->
+  <Weazel_SerialForger.description>對鼬族來說，複製序號就是身分。[PAWN_nameDef]把自己的序號改成更早的培養週期，冒充上位個體。這招管用了好一陣子，直到她被抓包為止。</Weazel_SerialForger.description>
+  <!-- EN: Weazel Vent Rat -->
+  <Weazel_VentRat.title>鼬族通風管老鼠</Weazel_VentRat.title>
+  <!-- EN: Vent Rat -->
+  <Weazel_VentRat.titleShort>通風管鼠</Weazel_VentRat.titleShort>
+  <!-- EN: To young Weazels, the factory vents were both a playground and a thieves' road. [PAWN_nameDef] crawled through the narrow ducts and stole rations to eat. -->
+  <Weazel_VentRat.description>對年幼的鼬族來說，工廠的通風管既是遊樂場，也是小偷的通道。[PAWN_nameDef]在狹窄的管道裡爬來爬去，偷配給糧來吃。</Weazel_VentRat.description>
+  <!-- EN: Weazel Mirror Twin -->
+  <Weazel_MirrorTwin.title>鼬族鏡像雙胞胎</Weazel_MirrorTwin.title>
+  <!-- EN: Mirror Twin -->
+  <Weazel_MirrorTwin.titleShort>鏡像雙胞胎</Weazel_MirrorTwin.titleShort>
+  <!-- EN: Weazels cloned in the same cycle are hard to tell apart. [PAWN_nameDef] loved swapping places with an identical-faced batchmate just to make fools of the instructors. -->
+  <Weazel_MirrorTwin.description>同一週期複製出來的鼬族很難分辨。[PAWN_nameDef]最愛跟長得一模一樣的同期互換身分，只為了把教官耍得團團轉。</Weazel_MirrorTwin.description>
+  <!-- EN: Weazel Pod Stowaway -->
+  <Weazel_PodStowaway.title>鼬族空投艙偷渡客</Weazel_PodStowaway.title>
+  <!-- EN: Pod Stowaway -->
+  <Weazel_PodStowaway.titleShort>艙內偷渡客</Weazel_PodStowaway.titleShort>
+  <!-- EN: Too young to join the raids, [PAWN_nameDef] stowed away in an assault pod. After she came back alive from her first real fight, no one called her too young ever again. -->
+  <Weazel_PodStowaway.description>[PAWN_nameDef]年紀太小，不能參加掠奪，於是偷偷躲進了突擊空投艙。自從她從第一場真正的戰鬥中活著回來後，再也沒有人說她年紀太小。</Weazel_PodStowaway.description>
+  <!-- EN: Weazel Pen Runner -->
+  <Weazel_PenRunner.title>鼬族圍欄跑腿</Weazel_PenRunner.title>
+  <!-- EN: Pen Runner -->
+  <Weazel_PenRunner.titleShort>圍欄跑腿</Weazel_PenRunner.titleShort>
+  <!-- EN: [PAWN_nameDef] ran between the slave pens carrying feed and water. That was when she learned the males were docile around her, and only her. -->
+  <Weazel_PenRunner.description>[PAWN_nameDef]在奴隸圍欄之間奔走，送飼料和水。她就是在那時發現，雄性在她身邊會變得溫馴，而且只對她這樣。</Weazel_PenRunner.description>
+  <!-- EN: Weazel Serum Test Subject -->
+  <Weazel_SerumSubject.title>鼬族血清實驗體</Weazel_SerumSubject.title>
+  <!-- EN: Test Subject -->
+  <Weazel_SerumSubject.titleShort>實驗體</Weazel_SerumSubject.titleShort>
+  <!-- EN: Before the experience serum was perfected, its prototypes were tested on young units first. [PAWN_nameDef] came to know more than the others, but the price was frequent nightmares. -->
+  <Weazel_SerumSubject.description>經驗血清完成之前，原型都會先在年幼的個體身上測試。[PAWN_nameDef]因此懂得比別人多，代價則是頻繁的惡夢。</Weazel_SerumSubject.description>
+  <!-- EN: Weazel G.A.M Keeper -->
+  <Weazel_GAMKeeper.title>鼬族G.A.M.保管員</Weazel_GAMKeeper.title>
+  <!-- EN: G.A.M Keeper -->
+  <Weazel_GAMKeeper.titleShort>G.A.M.保管員</Weazel_GAMKeeper.titleShort>
+  <!-- EN: G.A.M starts to rot once it warms up. In the freezer, [PAWN_nameDef] sorted and packed bundles of artificial muscle until her hands went numb. -->
+  <Weazel_GAMKeeper.description>G.A.M.一回溫就會開始腐壞。[PAWN_nameDef]在冷凍庫裡分類、打包一束束人工肌肉，直到雙手失去知覺。</Weazel_GAMKeeper.description>
+  <!-- EN: Weazel Blessed Culture -->
+  <Weazel_BlessedCulture.title>鼬族受祝福的培養體</Weazel_BlessedCulture.title>
+  <!-- EN: Blessed Culture -->
+  <Weazel_BlessedCulture.titleShort>受祝福者</Weazel_BlessedCulture.titleShort>
+  <!-- EN: In Weazel society, white fur alone grants the privilege of standing at the top of the caste. [PAWN_nameDef]'s place was decided while she was still in the culture vat, and it is nothing short of a blessing. -->
+  <Weazel_BlessedCulture.description>在鼬族社會裡，光是一身白毛就享有站在階級頂端的特權。[PAWN_nameDef]還在培養槽裡時，地位就已經決定了，這無疑是一種祝福。</Weazel_BlessedCulture.description>
+  <!-- EN: Weazel Sorted Unit -->
+  <Weazel_SortedUnit.title>鼬族分類個體</Weazel_SortedUnit.title>
+  <!-- EN: Sorted Unit -->
+  <Weazel_SortedUnit.titleShort>分類個體</Weazel_SortedUnit.titleShort>
+  <!-- EN: "This one's for sale. Over there." Those were the first words [PAWN_nameDef] heard when she opened her eyes to the world. -->
+  <Weazel_SortedUnit.description>「這個是要賣的。放那邊。」這是[PAWN_nameDef]睜開眼睛、來到這個世界時聽見的第一句話。</Weazel_SortedUnit.description>
+  <!-- EN: Weazel Culture Technician -->
+  <Weazel_CultureTechnician.title>鼬族培養技師</Weazel_CultureTechnician.title>
+  <!-- EN: Culture Technician -->
+  <Weazel_CultureTechnician.titleShort>培養技師</Weazel_CultureTechnician.titleShort>
+  <!-- EN: When the culture vats stop, Weazel society stops with them. [PAWN_nameDef] was a technician who tuned the vats' temperature, nutrient fluid and gene sequences, and she has seen a single mistake leave an entire generation deformed. -->
+  <Weazel_CultureTechnician.description>培養槽一停，鼬族社會也會跟著停擺。[PAWN_nameDef]是負責調整培養槽溫度、營養液和基因序列的技師，她親眼見過一個小失誤害得整整一代都成了畸形。</Weazel_CultureTechnician.description>
+  <!-- EN: Weazel Slaver -->
+  <Weazel_Slaver.title>鼬族奴隸商</Weazel_Slaver.title>
+  <!-- EN: Slaver -->
+  <Weazel_Slaver.titleShort>奴隸商</Weazel_Slaver.titleShort>
+  <!-- EN: Every slave the Weazels drag home is eventually sold to someone. [PAWN_nameDef] priced slaves by checking their teeth and muscles, and she was skilled at sending buyers away smiling. -->
+  <Weazel_Slaver.description>鼬族拖回家的每一個奴隸，最後都會賣給某個人。[PAWN_nameDef]靠檢查牙齒和肌肉來替奴隸定價，也很擅長讓買家笑著離開。</Weazel_Slaver.description>
+  <!-- EN: Weazel Wiretap Operator -->
+  <Weazel_WiretapOperator.title>鼬族竊聽操作員</Weazel_WiretapOperator.title>
+  <!-- EN: Wiretapper -->
+  <Weazel_WiretapOperator.titleShort>竊聽員</Weazel_WiretapOperator.titleShort>
+  <!-- EN: A raid begins with choosing the target. For days on end, [PAWN_nameDef] sat with her headset on, eavesdropping on trade ships and writing down their cargo lists and the strength of their guards. -->
+  <Weazel_WiretapOperator.description>掠奪從挑選目標開始。[PAWN_nameDef]一連好幾天戴著耳機坐在那裡，竊聽貿易船，抄下它們的貨物清單和護衛戰力。</Weazel_WiretapOperator.description>
+  <!-- EN: Weazel Male Snatcher -->
+  <Weazel_MaleSnatcher.title>鼬族雄性捕捉員</Weazel_MaleSnatcher.title>
+  <!-- EN: Male Snatcher -->
+  <Weazel_MaleSnatcher.titleShort>雄性捕捉員</Weazel_MaleSnatcher.titleShort>
+  <!-- EN: Males must not be killed. They must not even be scratched. [PAWN_nameDef] served on a capture squad that brought males back alive and unblemished. -->
+  <Weazel_MaleSnatcher.description>雄性不能殺，連一點擦傷都不行。[PAWN_nameDef]隸屬於捕捉小隊，負責把雄性毫髮無傷地活捉回來。</Weazel_MaleSnatcher.description>
+  <!-- EN: Weazel G.A.M Processor -->
+  <Weazel_GAMProcessor.title>鼬族G.A.M.加工員</Weazel_GAMProcessor.title>
+  <!-- EN: G.A.M Processor -->
+  <Weazel_GAMProcessor.titleShort>G.A.M.加工員</Weazel_GAMProcessor.titleShort>
+  <!-- EN: G.A.M taken from males cannot be used as it is. [PAWN_nameDef] cut and trimmed it into bundles of artificial muscle, and her blade is still precise. -->
+  <Weazel_GAMProcessor.description>從雄性身上取得的G.A.M.不能直接使用。[PAWN_nameDef]負責把它切割修整成一束束人工肌肉，她的刀法至今依然精準。</Weazel_GAMProcessor.description>
+  <!-- EN: Weazel Essence Dealer -->
+  <Weazel_EssenceDealer.title>鼬族精華販子</Weazel_EssenceDealer.title>
+  <!-- EN: Essence Dealer -->
+  <Weazel_EssenceDealer.titleShort>精華販子</Weazel_EssenceDealer.titleShort>
+  <!-- EN: For low-caste Weazels, essence is a luxury. [PAWN_nameDef] learned early on how to water it down and sell it at a premium. -->
+  <Weazel_EssenceDealer.description>對低階級的鼬族來說，精華是奢侈品。[PAWN_nameDef]很早就學會怎麼把精華摻水，再高價賣出去。</Weazel_EssenceDealer.description>
+  <!-- EN: Weazel Drill Instructor -->
+  <Weazel_DrillInstructor.title>鼬族新兵教官</Weazel_DrillInstructor.title>
+  <!-- EN: Instructor -->
+  <Weazel_DrillInstructor.titleShort>教官</Weazel_DrillInstructor.titleShort>
+  <!-- EN: Weazels fresh out of the factory don't even know how to hold a gun. [PAWN_nameDef] turned them into usable soldiers within a week, and she never counted the ones who didn't survive the process. -->
+  <Weazel_DrillInstructor.description>剛出廠的鼬族連槍都不會拿。[PAWN_nameDef]能在一週內把她們變成堪用的士兵，至於沒撐過訓練的有多少，她從來沒有數過。</Weazel_DrillInstructor.description>
+  <!-- EN: Weazel Deck Hand -->
+  <Weazel_DeckHand.title>鼬族甲板水手</Weazel_DeckHand.title>
+  <!-- EN: Deck Hand -->
+  <Weazel_DeckHand.titleShort>甲板水手</Weazel_DeckHand.titleShort>
+  <!-- EN: Something on a Weazel ship is always broken. Throughout every voyage, [PAWN_nameDef] patched the hull and replaced the piping, saving the ship from decompression more times than she can count. -->
+  <Weazel_DeckHand.description>鼬族的船上總有東西是壞的。每趟航程[PAWN_nameDef]都在修補船殼、更換管線，她讓這艘船免於失壓的次數，多到自己都數不清。</Weazel_DeckHand.description>
+  <!-- EN: Weazel Deserter -->
+  <Weazel_Deserter.title>鼬族逃兵</Weazel_Deserter.title>
+  <!-- EN: Deserter -->
+  <Weazel_Deserter.titleShort>逃兵</Weazel_Deserter.titleShort>
+  <!-- EN: Not every Weazel fights to the end. [PAWN_nameDef] broke ranks in the middle of a raid and hid on abandoned farmland at the edge of the system. No one knows whether her kin are still looking for her. -->
+  <Weazel_Deserter.description>不是每個鼬族都會戰到最後。[PAWN_nameDef]在掠奪途中脫離隊伍，躲進星系邊緣的廢棄農地。沒有人知道她的同族是不是還在找她。</Weazel_Deserter.description>
+  <!-- EN: Weazel Disposal Crew -->
+  <Weazel_DisposalCrew.title>鼬族報廢處理員</Weazel_DisposalCrew.title>
+  <!-- EN: Disposal Crew -->
+  <Weazel_DisposalCrew.titleShort>報廢處理員</Weazel_DisposalCrew.titleShort>
+  <!-- EN: Every day, the factory produces things that are no longer of use. Some of them are Weazels. [PAWN_nameDef] buried them, burned them, and did the same thing again the next day. -->
+  <Weazel_DisposalCrew.description>工廠每天都會產生不再有用的東西，其中有些是鼬族。[PAWN_nameDef]埋葬她們、焚燒她們，然後隔天再做一遍同樣的事。</Weazel_DisposalCrew.description>
+  <!-- EN: Weazel Officer Cadet -->
+  <Weazel_OfficerCadet.title>鼬族軍官候補生</Weazel_OfficerCadet.title>
+  <!-- EN: Officer Cadet -->
+  <Weazel_OfficerCadet.titleShort>軍官候補生</Weazel_OfficerCadet.titleShort>
+  <!-- EN: A white-furred Weazel learns to give orders before she learns to take them. [PAWN_nameDef] was raised as an officer cadet and believes that getting one's hands dirty is work for the lower castes. -->
+  <Weazel_OfficerCadet.description>白毛的鼬族在學會服從命令之前，就先學會了下達命令。[PAWN_nameDef]是以軍官候補生的身分培養長大的，她認為弄髒雙手是低階級的工作。</Weazel_OfficerCadet.description>
+  <!-- EN: Weazel Dairy Unit -->
+  <Weazel_DairyUnit.title>鼬族乳用個體</Weazel_DairyUnit.title>
+  <!-- EN: Dairy Unit -->
+  <Weazel_DairyUnit.titleShort>乳用個體</Weazel_DairyUnit.titleShort>
+  <!-- EN: [PAWN_nameDef] began and ended each day in the milking room. While she was being cared for she felt at ease, and the rest of the time she worked in the kitchen and the garden. -->
+  <Weazel_DairyUnit.description>[PAWN_nameDef]的每一天都在擠奶室開始，也在擠奶室結束。受人照料時她感到安心，其餘時間則在廚房和菜園裡工作。</Weazel_DairyUnit.description>
+  <!-- EN: Weazel Casing Collector -->
+  <Weazel_CasingCollector.title>鼬族彈殼收集員</Weazel_CasingCollector.title>
+  <!-- EN: Casing Collector -->
+  <Weazel_CasingCollector.titleShort>彈殼收集員</Weazel_CasingCollector.titleShort>
+  <!-- EN: Spent casings scattered across the firing range can be melted down and reused. [PAWN_nameDef] grew up gathering them, and by now she can name a gun just from the sound of its shot. -->
+  <Weazel_CasingCollector.description>散落在靶場上的空彈殼可以熔掉再利用。[PAWN_nameDef]從小撿彈殼長大，如今光聽槍聲就能說出是哪一把槍。</Weazel_CasingCollector.description>
+  <!-- EN: Weazel Ship Announcer -->
+  <Weazel_ShipAnnouncer.title>鼬族船艦廣播員</Weazel_ShipAnnouncer.title>
+  <!-- EN: Announcer -->
+  <Weazel_ShipAnnouncer.titleShort>廣播員</Weazel_ShipAnnouncer.titleShort>
+  <!-- EN: [PAWN_nameDef] handled the raider ship's intercom. From the launch signal to mealtime, every Weazel aboard started her day to that voice. -->
+  <Weazel_ShipAnnouncer.description>[PAWN_nameDef]負責掠奪船的船內廣播。從出擊信號到用餐時間，船上每個鼬族的一天都是從她的聲音開始的。</Weazel_ShipAnnouncer.description>
+  <!-- EN: Weazel Armory Sweeper -->
+  <Weazel_ArmorySweeper.title>鼬族軍械庫清潔員</Weazel_ArmorySweeper.title>
+  <!-- EN: Armory Sweeper -->
+  <Weazel_ArmorySweeper.titleShort>軍械庫清潔員</Weazel_ArmorySweeper.titleShort>
+  <!-- EN: [PAWN_nameDef] was put in charge of cleaning and oiling the armory's guns. She learned to strip and reassemble a rifle before she ever fired one. -->
+  <Weazel_ArmorySweeper.description>[PAWN_nameDef]負責替軍械庫的槍枝清潔上油。她還沒開過槍，就先學會了怎麼拆解和重新組裝步槍。</Weazel_ArmorySweeper.description>
+  <!-- EN: Weazel Left Behind -->
+  <Weazel_LeftBehind.title>被遺留的鼬族</Weazel_LeftBehind.title>
+  <!-- EN: Left Behind -->
+  <Weazel_LeftBehind.titleShort>被遺留者</Weazel_LeftBehind.titleShort>
+  <!-- EN: On the day the raiders pulled out, [PAWN_nameDef] was left alone on the planet. Until her kin came back for her, she built her own shack and grew her own food. -->
+  <Weazel_LeftBehind.description>掠奪隊撤離的那天，[PAWN_nameDef]獨自被留在了星球上。在同族回來接她之前，她自己搭了小屋，自己種東西吃。</Weazel_LeftBehind.description>
+  <!-- EN: Weazel Little Interpreter -->
+  <Weazel_LittleInterpreter.title>鼬族小翻譯</Weazel_LittleInterpreter.title>
+  <!-- EN: Interpreter -->
+  <Weazel_LittleInterpreter.titleShort>翻譯</Weazel_LittleInterpreter.titleShort>
+  <!-- EN: [PAWN_nameDef] hung around the captured prisoners and picked up their languages. Whenever the adults needed a prisoner interrogated, they sent for her. -->
+  <Weazel_LittleInterpreter.description>[PAWN_nameDef]老是待在俘虜身邊，因此學會了他們的語言。每當大人們需要審問俘虜，就會派人來找她。</Weazel_LittleInterpreter.description>
+  <!-- EN: Weazel Target Runner -->
+  <Weazel_TargetRunner.title>鼬族靶場跑腿</Weazel_TargetRunner.title>
+  <!-- EN: Target Runner -->
+  <Weazel_TargetRunner.titleShort>靶場跑腿</Weazel_TargetRunner.titleShort>
+  <!-- EN: [PAWN_nameDef] set the fallen targets back up on the firing range. Darting between flying bullets taught her how to keep her head down. -->
+  <Weazel_TargetRunner.description>[PAWN_nameDef]負責把靶場上倒下的靶子重新立起來。在飛來飛去的子彈之間穿梭，讓她學會了怎麼把頭壓低。</Weazel_TargetRunner.description>
+  <!-- EN: Weazel Apprentice Mechanic -->
+  <Weazel_ApprenticeMechanic.title>鼬族見習技工</Weazel_ApprenticeMechanic.title>
+  <!-- EN: Apprentice -->
+  <Weazel_ApprenticeMechanic.titleShort>見習生</Weazel_ApprenticeMechanic.titleShort>
+  <!-- EN: [PAWN_nameDef] grew up hauling tools around the factory workshop. She held a wrench before she could hold a conversation, and she still finds machines easier than people. -->
+  <Weazel_ApprenticeMechanic.description>[PAWN_nameDef]從小就在工廠的工坊裡搬工具。她還不太會跟人說話，就已經會拿扳手了，至今她仍覺得機器比人好相處。</Weazel_ApprenticeMechanic.description>
+  <!-- EN: Weazel Ration Line Brawler -->
+  <Weazel_RationBrawler.title>鼬族配給隊伍的打手</Weazel_RationBrawler.title>
+  <!-- EN: Ration Brawler -->
+  <Weazel_RationBrawler.titleShort>配給打手</Weazel_RationBrawler.titleShort>
+  <!-- EN: In the ration line, whoever stands first eats more. [PAWN_nameDef] defended her spot with her fists every morning, and she never once went hungry. -->
+  <Weazel_RationBrawler.description>領配給的時候，排在越前面就吃得越多。[PAWN_nameDef]每天早上都用拳頭守住自己的位置，從來沒有餓過肚子。</Weazel_RationBrawler.description>
+  <!-- EN: Weazel Star Chart Kid -->
+  <Weazel_StarChartKid.title>鼬族星圖小孩</Weazel_StarChartKid.title>
+  <!-- EN: Star Chart Kid -->
+  <Weazel_StarChartKid.titleShort>星圖小孩</Weazel_StarChartKid.titleShort>
+  <!-- EN: [PAWN_nameDef] sat glued to the navigation room window, memorizing constellations. Whenever the navigators got lost, they jokingly asked her for directions. -->
+  <Weazel_StarChartKid.description>[PAWN_nameDef]總是黏在領航室的窗邊背星座。每當領航員迷路，就會開玩笑地向她問路。</Weazel_StarChartKid.description>
+  <!-- EN: Weazel Holo Collector -->
+  <Weazel_HoloCollector.title>鼬族全像影片收藏家</Weazel_HoloCollector.title>
+  <!-- EN: Holo Collector -->
+  <Weazel_HoloCollector.titleShort>影片收藏家</Weazel_HoloCollector.titleShort>
+  <!-- EN: Old video records found among the loot were [PAWN_nameDef]'s treasures. She stayed up all night secretly copying the songs and dances of other races. -->
+  <Weazel_HoloCollector.description>從戰利品裡翻出來的老舊影像紀錄，是[PAWN_nameDef]的寶物。她常常徹夜不睡，偷偷模仿其他種族的歌曲和舞蹈。</Weazel_HoloCollector.description>
+  <!-- EN: Weazel Corridor Tag Champ -->
+  <Weazel_CorridorTagChamp.title>鼬族走廊鬼抓人冠軍</Weazel_CorridorTagChamp.title>
+  <!-- EN: Tag Champ -->
+  <Weazel_CorridorTagChamp.titleShort>鬼抓人冠軍</Weazel_CorridorTagChamp.titleShort>
+  <!-- EN: The narrow ship corridors were the young Weazels' playground. [PAWN_nameDef] was never once caught at tag, and she is just as nimble today. -->
+  <Weazel_CorridorTagChamp.description>狹窄的船艦走廊是年幼鼬族的遊樂場。[PAWN_nameDef]玩鬼抓人從來沒有被抓到過，如今的她依然一樣敏捷。</Weazel_CorridorTagChamp.description>
+  <!-- EN: Weazel Raid Game -->
+  <Weazel_RaidGame.title>鼬族掠奪遊戲</Weazel_RaidGame.title>
+  <!-- EN: Raid Game -->
+  <Weazel_RaidGame.titleShort>掠奪遊戲</Weazel_RaidGame.titleShort>
+  <!-- EN: Young Weazels grow up playing raid with toy guns. [PAWN_nameDef] always played the assault leader and counted the days until her first real raid. -->
+  <Weazel_RaidGame.description>年幼的鼬族都是拿著玩具槍玩掠奪遊戲長大的。[PAWN_nameDef]每次都扮演突擊隊長，數著日子等待她第一次真正的掠奪。</Weazel_RaidGame.description>
+  <!-- EN: Weazel Pest Hunter -->
+  <Weazel_PestHunter.title>鼬族害蟲獵人</Weazel_PestHunter.title>
+  <!-- EN: Pest Hunter -->
+  <Weazel_PestHunter.titleShort>害蟲獵人</Weazel_PestHunter.titleShort>
+  <!-- EN: The hydroponics farm is always crawling with pests. [PAWN_nameDef] set traps and chased small creatures around, learning to read how animals move. -->
+  <Weazel_PestHunter.description>水耕農場裡總是爬滿害蟲。[PAWN_nameDef]四處設陷阱、追著小動物跑，學會了怎麼看懂動物的動作。</Weazel_PestHunter.description>
+  <!-- EN: Weazel Broken Bot Friend -->
+  <Weazel_BrokenBotFriend.title>鼬族故障機器人的朋友</Weazel_BrokenBotFriend.title>
+  <!-- EN: Bot Friend -->
+  <Weazel_BrokenBotFriend.titleShort>機器人之友</Weazel_BrokenBotFriend.titleShort>
+  <!-- EN: [PAWN_nameDef]'s only friend was a broken robot she dragged home from the scrapyard. She spent her childhood pulling parts off and bolting them back on, trying to fix it. -->
+  <Weazel_BrokenBotFriend.description>[PAWN_nameDef]唯一的朋友，是她從廢料場拖回家的故障機器人。她的童年都花在把零件拆下來又栓回去，努力想把它修好。</Weazel_BrokenBotFriend.description>
+  <!-- EN: Weazel Cargo Hold Born -->
+  <Weazel_CargoHoldBorn.title>鼬族貨艙出生</Weazel_CargoHoldBorn.title>
+  <!-- EN: Hold Born -->
+  <Weazel_CargoHoldBorn.titleShort>貨艙出生</Weazel_CargoHoldBorn.titleShort>
+  <!-- EN: [PAWN_nameDef] was born not in a factory but in a raider ship's cargo hold. Raised among crates and ore, she found a swaying floor as comforting as a cradle. -->
+  <Weazel_CargoHoldBorn.description>[PAWN_nameDef]不是在工廠，而是在掠奪船的貨艙裡出生的。她在箱子和礦石之間長大，搖晃的地板對她來說就像搖籃一樣令人安心。</Weazel_CargoHoldBorn.description>
+  <!-- EN: Weazel Batch Leader -->
+  <Weazel_BatchLeader.title>鼬族同期代表</Weazel_BatchLeader.title>
+  <!-- EN: Batch Leader -->
+  <Weazel_BatchLeader.titleShort>同期代表</Weazel_BatchLeader.titleShort>
+  <!-- EN: Even Weazels cultured in the same cycle need someone to speak for them. [PAWN_nameDef] took the instructors' scolding on behalf of her batchmates and sharpened her tongue doing it. -->
+  <Weazel_BatchLeader.description>即使是同一週期培養的鼬族，也需要有人替她們說話。[PAWN_nameDef]代替同期挨教官的罵，也因此練就了一張利嘴。</Weazel_BatchLeader.description>
+  <!-- EN: Weazel Complex -->
+  <Weazel_Complex.title>自卑的鼬族</Weazel_Complex.title>
+  <!-- EN: Complex -->
+  <Weazel_Complex.titleShort>自卑</Weazel_Complex.titleShort>
+  <!-- EN: [PAWN_nameDef] is convinced that she looks different from every other Weazel. That obsession has made her timid. -->
+  <Weazel_Complex.description>[PAWN_nameDef]深信自己長得跟其他鼬族都不一樣。這份執念讓她變得畏畏縮縮。</Weazel_Complex.description>
+  <!-- EN: Weazel Cargo Appraiser -->
+  <Weazel_CargoAppraiser.title>鼬族貨物鑑定師</Weazel_CargoAppraiser.title>
+  <!-- EN: Appraiser -->
+  <Weazel_CargoAppraiser.titleShort>鑑定師</Weazel_CargoAppraiser.titleShort>
+  <!-- EN: Telling which stolen cargo is worth anything is a skill of its own. [PAWN_nameDef] could tell whether a crate held money before it was even opened. -->
+  <Weazel_CargoAppraiser.description>分辨搶來的貨物值不值錢，本身就是一門技術。[PAWN_nameDef]連箱子都不用打開，就知道裡面有沒有錢。</Weazel_CargoAppraiser.description>
+  <!-- EN: Weazel Ship Mechanic -->
+  <Weazel_ShipMechanic.title>鼬族船艦技工</Weazel_ShipMechanic.title>
+  <!-- EN: Ship Mechanic -->
+  <Weazel_ShipMechanic.titleShort>船艦技工</Weazel_ShipMechanic.titleShort>
+  <!-- EN: [PAWN_nameDef] practically lived in the raider ship's engine room. The captain might not have known it, but the ship never flew right without her. -->
+  <Weazel_ShipMechanic.description>[PAWN_nameDef]幾乎是住在掠奪船的輪機室裡。船長也許不知道，但沒有她，這艘船從來沒有好好飛過。</Weazel_ShipMechanic.description>
+  <!-- EN: Weazel Assault Squad Lead -->
+  <Weazel_AssaultLead.title>鼬族突擊隊領頭</Weazel_AssaultLead.title>
+  <!-- EN: Assault Lead -->
+  <Weazel_AssaultLead.titleShort>突擊領頭</Weazel_AssaultLead.titleShort>
+  <!-- EN: [PAWN_nameDef] led the assault squad at the very front of the Double Fang protocol. Once she started running, the Weazels behind her followed without hesitation. -->
+  <Weazel_AssaultLead.description>[PAWN_nameDef]在雙牙協定的最前線帶領突擊隊。只要她一開始奔跑，身後的鼬族就會毫不猶豫地跟上。</Weazel_AssaultLead.description>
+  <!-- EN: Weazel Spotter -->
+  <Weazel_Spotter.title>鼬族觀測手</Weazel_Spotter.title>
+  <!-- EN: Spotter -->
+  <Weazel_Spotter.titleShort>觀測手</Weazel_Spotter.titleShort>
+  <!-- EN: [PAWN_nameDef] was a spotter, reading range and wind for the sniper beside her. Someone else pulled the trigger, but she was always the one who picked the target. -->
+  <Weazel_Spotter.description>[PAWN_nameDef]是觀測手，替身旁的狙擊手判讀距離和風向。扣扳機的是別人，但挑選目標的永遠是她。</Weazel_Spotter.description>
+  <!-- EN: Weazel Prisoner Escort -->
+  <Weazel_PrisonerEscort.title>鼬族俘虜押送員</Weazel_PrisonerEscort.title>
+  <!-- EN: Escort -->
+  <Weazel_PrisonerEscort.titleShort>押送員</Weazel_PrisonerEscort.titleShort>
+  <!-- EN: [PAWN_nameDef] hauled captured males back to the ship. Even prisoners twice her size walked meekly in front of her. -->
+  <Weazel_PrisonerEscort.description>[PAWN_nameDef]負責把抓到的雄性押回船上。就連體型是她兩倍的俘虜，也會乖乖走在她前面。</Weazel_PrisonerEscort.description>
+  <!-- EN: Weazel Raid Camp Cook -->
+  <Weazel_CampCook.title>鼬族掠奪營地廚師</Weazel_CampCook.title>
+  <!-- EN: Camp Cook -->
+  <Weazel_CampCook.titleShort>營地廚師</Weazel_CampCook.titleShort>
+  <!-- EN: [PAWN_nameDef] fed the raid camps set up on planets. Whatever she scrounged locally, she turned into something edible. -->
+  <Weazel_CampCook.description>[PAWN_nameDef]負責餵飽設在各個星球上的掠奪營地。不管在當地搜刮到什麼，她都有辦法變成能吃的東西。</Weazel_CampCook.description>
+  <!-- EN: Weazel Demolitionist -->
+  <Weazel_Demolitionist.title>鼬族爆破手</Weazel_Demolitionist.title>
+  <!-- EN: Demolitionist -->
+  <Weazel_Demolitionist.titleShort>爆破手</Weazel_Demolitionist.titleShort>
+  <!-- EN: The quickest way through a trade ship's bulkhead is explosives. [PAWN_nameDef] can measure a charge by eye, and she still has all ten fingers. -->
+  <Weazel_Demolitionist.description>要穿過貿易船的艙壁，最快的方法就是炸藥。[PAWN_nameDef]用肉眼就能估出藥量，而且十根手指都還在。</Weazel_Demolitionist.description>
+  <!-- EN: Weazel Navigator -->
+  <Weazel_Navigator.title>鼬族領航員</Weazel_Navigator.title>
+  <!-- EN: Navigator -->
+  <Weazel_Navigator.titleShort>領航員</Weazel_Navigator.titleShort>
+  <!-- EN: [PAWN_nameDef] plotted the raider ship's courses. Every route that slipped past the patrols to pounce on a trade ship was drawn in her head first. -->
+  <Weazel_Navigator.description>[PAWN_nameDef]負責規劃掠奪船的航線。每一條避開巡邏隊、撲向貿易船的路線，都是先在她腦中畫好的。</Weazel_Navigator.description>
+  <!-- EN: Weazel Ammo Maker -->
+  <Weazel_AmmoMaker.title>鼬族彈藥製造員</Weazel_AmmoMaker.title>
+  <!-- EN: Ammo Maker -->
+  <Weazel_AmmoMaker.titleShort>彈藥製造員</Weazel_AmmoMaker.titleShort>
+  <!-- EN: [PAWN_nameDef] turned out thousands of rounds a day. She decided not to think about where they ended up. -->
+  <Weazel_AmmoMaker.description>[PAWN_nameDef]每天要生產數千發子彈。她決定不去想那些子彈最後去了哪裡。</Weazel_AmmoMaker.description>
+  <!-- EN: Weazel Combat Medic -->
+  <Weazel_CombatMedic.title>鼬族戰地醫護兵</Weazel_CombatMedic.title>
+  <!-- EN: Combat Medic -->
+  <Weazel_CombatMedic.titleShort>醫護兵</Weazel_CombatMedic.titleShort>
+  <!-- EN: [PAWN_nameDef] dragged fallen Weazels out of the crossfire and bandaged them on the spot. She remembers the faces she lost better than the ones she saved. -->
+  <Weazel_CombatMedic.description>[PAWN_nameDef]會把倒下的鼬族拖出交火區，當場替她們包紮。比起救回來的臉孔，她更記得那些沒能救回來的。</Weazel_CombatMedic.description>
+  <!-- EN: Weazel Refiner Operator -->
+  <Weazel_RefinerOperator.title>鼬族精煉設備操作員</Weazel_RefinerOperator.title>
+  <!-- EN: Refiner -->
+  <Weazel_RefinerOperator.titleShort>精煉員</Weazel_RefinerOperator.titleShort>
+  <!-- EN: [PAWN_nameDef] ran the essence refinery. One look at the concentrate's color told her whether the batch was good. -->
+  <Weazel_RefinerOperator.description>[PAWN_nameDef]負責操作精華精煉設備。只要看一眼濃縮液的顏色，她就知道這一批好不好。</Weazel_RefinerOperator.description>
+  <!-- EN: Weazel Smuggler -->
+  <Weazel_Smuggler.title>鼬族走私者</Weazel_Smuggler.title>
+  <!-- EN: Smuggler -->
+  <Weazel_Smuggler.titleShort>走私者</Weazel_Smuggler.titleShort>
+  <!-- EN: Not every Weazel makes a living by raiding. [PAWN_nameDef] ran goods past the checkpoints, and when she had to, she shot her way through. -->
+  <Weazel_Smuggler.description>不是每個鼬族都靠掠奪維生。[PAWN_nameDef]帶著貨物闖過一個個檢查哨，必要的時候，也會一路開槍殺出去。</Weazel_Smuggler.description>
+  <!-- EN: Weazel Old Pirate -->
+  <Weazel_OldPirate.title>鼬族老海盜</Weazel_OldPirate.title>
+  <!-- EN: Old Pirate -->
+  <Weazel_OldPirate.titleShort>老海盜</Weazel_OldPirate.titleShort>
+  <!-- EN: [PAWN_nameDef] is a veteran who has survived countless raids. The young ones only half believe her war stories, but her scars don't lie. -->
+  <Weazel_OldPirate.description>[PAWN_nameDef]是歷經無數次掠奪仍活下來的老手。年輕的鼬族對她的戰爭故事只信一半，但她身上的傷疤不會說謊。</Weazel_OldPirate.description>
+  <!-- EN: Weazel Slave Pen Keeper -->
+  <Weazel_SlavePenKeeper.title>鼬族奴隸圍欄管理員</Weazel_SlavePenKeeper.title>
+  <!-- EN: Pen Keeper -->
+  <Weazel_SlavePenKeeper.titleShort>圍欄管理員</Weazel_SlavePenKeeper.titleShort>
+  <!-- EN: [PAWN_nameDef] managed the feeding and health of the slave pens. She knew better than anyone that a product's condition is its price. -->
+  <Weazel_SlavePenKeeper.description>[PAWN_nameDef]負責管理奴隸圍欄的餵食和健康。她比誰都清楚，商品的狀態就是商品的價格。</Weazel_SlavePenKeeper.description>
+  <!-- EN: Weazel Turret Tech -->
+  <Weazel_TurretTech.title>鼬族砲塔技師</Weazel_TurretTech.title>
+  <!-- EN: Turret Tech -->
+  <Weazel_TurretTech.titleShort>砲塔技師</Weazel_TurretTech.titleShort>
+  <!-- EN: [PAWN_nameDef] built and maintained the turrets ringing the raid camps. No enemy has ever made it past a line she set up. -->
+  <Weazel_TurretTech.description>[PAWN_nameDef]負責建造和維護掠奪營地周圍的砲塔。從來沒有敵人能越過她布下的防線。</Weazel_TurretTech.description>
+  <!-- EN: Weazel Planet Scout -->
+  <Weazel_PlanetScout.title>鼬族星球斥候</Weazel_PlanetScout.title>
+  <!-- EN: Scout -->
+  <Weazel_PlanetScout.titleShort>斥候</Weazel_PlanetScout.titleShort>
+  <!-- EN: Scouts set foot on a planet before the raid does. [PAWN_nameDef] roamed forests and deserts alone, marking colonies and their defenses. -->
+  <Weazel_PlanetScout.description>斥候會比掠奪隊更早踏上星球。[PAWN_nameDef]獨自走遍森林和沙漠，標記殖民地和它們的防禦。</Weazel_PlanetScout.description>
+  <!-- EN: Weazel Archivist -->
+  <Weazel_Archivist.title>鼬族記錄官</Weazel_Archivist.title>
+  <!-- EN: Archivist -->
+  <Weazel_Archivist.titleShort>記錄官</Weazel_Archivist.titleShort>
+  <!-- EN: [PAWN_nameDef] recorded every raid's kills and spoils. Many of the Weazels' war stories grew a little bigger passing through her pen. -->
+  <Weazel_Archivist.description>[PAWN_nameDef]記錄下每次掠奪的擊殺數和戰利品。許多鼬族的戰爭故事，經過她的筆之後都變得更誇張了一點。</Weazel_Archivist.description>
+  <!-- EN: Weazel Auctioneer -->
+  <Weazel_Auctioneer.title>鼬族拍賣師</Weazel_Auctioneer.title>
+  <!-- EN: Auctioneer -->
+  <Weazel_Auctioneer.titleShort>拍賣師</Weazel_Auctioneer.titleShort>
+  <!-- EN: [PAWN_nameDef] ran the auction house that sold off loot and slaves. Every time her gavel came down, the price had crept up just a little more. -->
+  <Weazel_Auctioneer.description>[PAWN_nameDef]經營著拍賣戰利品和奴隸的拍賣行。每次她落槌的時候，價格總是又悄悄往上爬了一點。</Weazel_Auctioneer.description>
+  <!-- EN: Weazel Mine Foreman -->
+  <Weazel_MineForeman.title>鼬族礦場工頭</Weazel_MineForeman.title>
+  <!-- EN: Mine Foreman -->
+  <Weazel_MineForeman.titleShort>礦場工頭</Weazel_MineForeman.titleShort>
+  <!-- EN: [PAWN_nameDef] drove slaves to dig an asteroid mine. She could smell which rock hid a vein. -->
+  <Weazel_MineForeman.description>[PAWN_nameDef]驅使奴隸開採小行星礦場。哪塊岩石藏著礦脈，她用聞的就知道。</Weazel_MineForeman.description>
+  <!-- EN: Weazel Pod Survivor -->
+  <Weazel_PodSurvivor.title>鼬族逃生艙倖存者</Weazel_PodSurvivor.title>
+  <!-- EN: Pod Survivor -->
+  <Weazel_PodSurvivor.titleShort>逃生艙倖存者</Weazel_PodSurvivor.titleShort>
+  <!-- EN: The day her raider ship was shot down, [PAWN_nameDef] threw herself into an escape pod. The years she held out alone on a strange planet made her tougher than anyone. -->
+  <Weazel_PodSurvivor.description>掠奪船被擊落的那天，[PAWN_nameDef]縱身跳進了逃生艙。在陌生星球上獨自撐過的那些年，讓她變得比任何人都堅強。</Weazel_PodSurvivor.description>
+  <!-- EN: Weazel Molly Handler -->
+  <Weazel_MollyHandler.title>鼬族茉莉馴養師</Weazel_MollyHandler.title>
+  <!-- EN: Molly Handler -->
+  <Weazel_MollyHandler.titleShort>茉莉馴養師</Weazel_MollyHandler.titleShort>
+  <!-- EN: Even mechanical beasts need taming. [PAWN_nameDef] handled mollies, and she swapped out their broken parts herself. -->
+  <Weazel_MollyHandler.description>就算是機械野獸也需要馴服。[PAWN_nameDef]負責照料茉莉，壞掉的零件也都是她親手更換的。</Weazel_MollyHandler.description>
+  <!-- EN: Weazel Pit Fighter -->
+  <Weazel_PitFighter.title>鼬族鬥技場鬥士</Weazel_PitFighter.title>
+  <!-- EN: Pit Fighter -->
+  <Weazel_PitFighter.titleShort>鬥士</Weazel_PitFighter.titleShort>
+  <!-- EN: [PAWN_nameDef] fought in the arena where Weazels bet on the outcome. Male or beast, she was always the last one standing. -->
+  <Weazel_PitFighter.description>[PAWN_nameDef]在鬥技場裡戰鬥，讓鼬族們下注賭勝負。不管對手是雄性還是野獸，最後站著的永遠是她。</Weazel_PitFighter.description>
 </LanguageData>

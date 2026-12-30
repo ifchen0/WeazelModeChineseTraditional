@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: distracted focus -->
+  <Weazel_PheromoneDistraction.label>注意力渙散</Weazel_PheromoneDistraction.label>
+  <!-- EN: The pheromone of a Pure Snow makes them seem beautiful, breaking this creature's focus. Shooting accuracy and melee hit chance are reduced.\n\nIt wears off soon after moving away from the Pure Snow. -->
+  <Weazel_PheromoneDistraction.description>純雪的費洛蒙讓對方看起來很美，打亂了這個生物的專注力。射擊準度和近戰命中率降低。\n\n遠離純雪後很快就會消退。</Weazel_PheromoneDistraction.description>
+</LanguageData>

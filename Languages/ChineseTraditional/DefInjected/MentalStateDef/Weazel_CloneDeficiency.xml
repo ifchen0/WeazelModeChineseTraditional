@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: clone deficiency -->
+  <Weazel_CloneDeficiency.label>複製體缺乏症</Weazel_CloneDeficiency.label>
+  <!-- EN: {0} is no longer suffering from clone deficiency. -->
+  <Weazel_CloneDeficiency.recoveryMessage>{0}不再受複製體缺乏症所苦。</Weazel_CloneDeficiency.recoveryMessage>
+  <!-- EN: clone deficiency -->
+  <Weazel_CloneDeficiency.beginLetterLabel>複製體缺乏症</Weazel_CloneDeficiency.beginLetterLabel>
+  <!-- EN: {0} has broken down after going too long without seeing another Weazel, and is wandering aimlessly in search of one.\n\nThey will calm down as soon as another Weazel is nearby. -->
+  <Weazel_CloneDeficiency.beginLetter>{0}太久沒有見到其他鼬族，已經崩潰，正漫無目的地遊蕩，尋找其他鼬族。\n\n只要附近出現其他鼬族，就會立刻冷靜下來。</Weazel_CloneDeficiency.beginLetter>
+  <!-- EN: Mental state: Clone deficiency -->
+  <Weazel_CloneDeficiency.baseInspectLine>心理狀態：複製體缺乏症</Weazel_CloneDeficiency.baseInspectLine>
+</LanguageData>

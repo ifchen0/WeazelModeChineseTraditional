@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: elite admiration -->
+  <Weazel_EliteAdmiration.stages.0.label>菁英憧憬</Weazel_EliteAdmiration.stages.0.label>
+  <!-- EN: There's a Pure Snow with us. Could I ever become like that someday? -->
+  <Weazel_EliteAdmiration.stages.0.description>有純雪跟我們在一起。我有一天也能變成那樣嗎？</Weazel_EliteAdmiration.stages.0.description>
+  <!-- EN: elite envy -->
+  <Weazel_EliteAdmiration.stages.1.label>菁英嫉妒</Weazel_EliteAdmiration.stages.1.label>
+  <!-- EN: Why are there so many Pure Snows? They get all the special treatment, and what am I? -->
+  <Weazel_EliteAdmiration.stages.1.description>為什麼有這麼多純雪？特殊待遇全都給了她們，那我算什麼？</Weazel_EliteAdmiration.stages.1.description>
+  <!-- EN: privilege -->
+  <Weazel_Privilege.stages.0.label>特權意識</Weazel_Privilege.stages.0.label>
+  <!-- EN: There's another with white fur here, worthy of my rank. We are special. -->
+  <Weazel_Privilege.stages.0.description>這裡還有另一個白毛，配得上我的身分。我們是特別的。</Weazel_Privilege.stages.0.description>
+  <!-- EN: rivalry -->
+  <Weazel_PureSnowRivalry.stages.0.label>競爭意識</Weazel_PureSnowRivalry.stages.0.label>
+  <!-- EN: death of a lesser specimen -->
+  <Weazel_LesserCloneDied.stages.0.label>低階個體死亡</Weazel_LesserCloneDied.stages.0.label>
+  <!-- EN: Just one less lesser specimen. The factory can always print another. -->
+  <Weazel_LesserCloneDied.stages.0.description>不過是少了一個低階個體。工廠隨時都能再印一個出來。</Weazel_LesserCloneDied.stages.0.description>
+  <!-- EN: livestock without a master -->
+  <Weazel_NoMaster.stages.0.label>失去主人的家畜</Weazel_NoMaster.stages.0.label>
+  <!-- EN: There's no master at all... What are we supposed to do on our own? -->
+  <Weazel_NoMaster.stages.0.description>一個主人都沒有……只剩我們自己，該怎麼辦才好？</Weazel_NoMaster.stages.0.description>
+  <!-- EN: neglected -->
+  <Weazel_Unmanaged.stages.0.label>無人照料</Weazel_Unmanaged.stages.0.label>
+  <!-- EN: My chest is so full it hurts... Nobody is taking care of me. -->
+  <Weazel_Unmanaged.stages.0.description>胸口脹得好痛……沒有人照顧我。</Weazel_Unmanaged.stages.0.description>
+  <!-- EN: milked -->
+  <Weazel_Milked.stages.0.label>擠過奶</Weazel_Milked.stages.0.label>
+  <!-- EN: Being taken care of makes me feel safe. -->
+  <Weazel_Milked.stages.0.description>有人照顧我，讓我覺得很安心。</Weazel_Milked.stages.0.description>
+</LanguageData>

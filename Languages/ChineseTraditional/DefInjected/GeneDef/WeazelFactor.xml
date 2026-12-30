@@ -1,9 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: Weazel factor -->
-  <Weazel_WeazelFactor.label>鼬族因子</Weazel_WeazelFactor.label>
+  <!-- EN: Weazel normal factor -->
+  <Weazel_WeazelFactor.label>鼬族普通因子</Weazel_WeazelFactor.label>
   <!-- EN: Weazel -->
   <Weazel_WeazelFactor.labelShortAdj>鼬族</Weazel_WeazelFactor.labelShortAdj>
-  <!-- EN: A unique genetic factor carried by every Weazel. Whatever race's genes she inherits, a Weazel face and body will always appear, and other genes that affect appearance are deactivated.\n\nThis factor is always passed on to children even if only one parent carries it, and it cannot be obtained through gene extraction. -->
-  <Weazel_WeazelFactor.description>所有鼬族都帶有的獨特遺傳因子。無論繼承了哪個種族的基因，都必定呈現鼬族的臉孔與身體，其他影響外觀的基因則會失效。\n\n只要父母其中一方帶有此因子，就必定會遺傳給子女，而且無法透過基因抽取取得。</Weazel_WeazelFactor.description>
+  <!-- EN: A unique genetic factor carried by normal Weazels. Whatever race's genes she inherits, a Weazel face and body will always appear, and other genes that affect appearance are deactivated.\n\nThis factor is always passed on to children even if only one parent carries it, and it cannot be obtained through gene extraction. -->
+  <Weazel_WeazelFactor.description>普通鼬族帶有的獨特遺傳因子。無論繼承了哪個種族的基因，都必定呈現鼬族的臉孔與身體，其他影響外觀的基因則會失效。\n\n只要父母其中一方帶有此因子，就必定會遺傳給子女，而且無法透過基因抽取取得。</Weazel_WeazelFactor.description>
+  <!-- EN: Weazel Pure Snow factor -->
+  <Weazel_PureSnowFactor.label>鼬族純雪因子</Weazel_PureSnowFactor.label>
+  <!-- EN: Pure Snow -->
+  <Weazel_PureSnowFactor.labelShortAdj>純雪</Weazel_PureSnowFactor.labelShortAdj>
+  <!-- EN: A unique genetic factor carried by Pure Snow Weazels. The face and body of a snow-white, stoat-like Weazel will always appear, and other genes that affect appearance are deactivated.\n\nWeazels with this factor do not grieve when a normal or Milkbag Weazel dies. In fact, it lifts their mood.\n\nThis factor is always passed on to children even if only one parent carries it, and it cannot be obtained through gene extraction. -->
+  <Weazel_PureSnowFactor.description>純雪鼬族帶有的獨特遺傳因子。必定呈現全身雪白、形似白鼬的鼬族臉孔與身體，其他影響外觀的基因則會失效。\n\n擁有此因子的鼬族，在普通鼬族或奶袋死亡時不會悲傷，心情反而會變好。\n\n只要父母其中一方帶有此因子，就必定會遺傳給子女，而且無法透過基因抽取取得。</Weazel_PureSnowFactor.description>
+  <!-- EN: Weazel Milkbag factor -->
+  <Weazel_MilkbagFactor.label>鼬族奶袋因子</Weazel_MilkbagFactor.label>
+  <!-- EN: Milkbag -->
+  <Weazel_MilkbagFactor.labelShortAdj>奶袋</Weazel_MilkbagFactor.labelShortAdj>
+  <!-- EN: A unique genetic factor carried by Milkbag Weazels. A Milkbag body with a Weazel face will always appear, and a barcode-like pattern forms naturally somewhere on the body. Other genes that affect appearance are deactivated.\n\nThis factor is always passed on to children even if only one parent carries it, and it cannot be obtained through gene extraction. -->
+  <Weazel_MilkbagFactor.description>奶袋鼬族帶有的獨特遺傳因子。必定呈現奶袋的身體與鼬族的臉孔，身上某處還會自然形成類似條碼的紋路。其他影響外觀的基因則會失效。\n\n只要父母其中一方帶有此因子，就必定會遺傳給子女，而且無法透過基因抽取取得。</Weazel_MilkbagFactor.description>
 </LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: livestock lover -->
+  <Weazel_MilkbagLoverOpinion.stages.0.label>跟家畜谈恋爱</Weazel_MilkbagLoverOpinion.stages.0.label>
+  <!-- EN: fooling around with a milkbag -->
+  <Weazel_MilkbagCoupleMood.stages.0.label>跟奶袋厮混</Weazel_MilkbagCoupleMood.stages.0.label>
+  <!-- EN: Who would want to do that with livestock.. It's disgusting just to look at. -->
+  <Weazel_MilkbagCoupleMood.stages.0.description>谁会想跟家畜做那种事……光看就恶心。</Weazel_MilkbagCoupleMood.stages.0.description>
+</LanguageData>

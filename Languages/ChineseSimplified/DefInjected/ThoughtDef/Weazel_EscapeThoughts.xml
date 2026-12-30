@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: new master -->
+  <Weazel_NewMaster.stages.0.label>新主人</Weazel_NewMaster.stages.0.label>
+  <!-- EN: Our new master got us out of there. This time we won't be thrown away. -->
+  <Weazel_NewMaster.stages.0.description>新主人把我们从那里带出来了。这次我们不会再被丢掉了。</Weazel_NewMaster.stages.0.description>
+  <!-- EN: new master -->
+  <Weazel_NewMasterBought.stages.0.label>新主人</Weazel_NewMasterBought.stages.0.label>
+  <!-- EN: My new master chose me. This time I won't be thrown away. -->
+  <Weazel_NewMasterBought.stages.0.description>新主人选了我。这次我不会再被丢掉了。</Weazel_NewMasterBought.stages.0.description>
+</LanguageData>

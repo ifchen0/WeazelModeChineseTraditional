@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Weazel: An Unexpected Escape -->
+  <Weazel_EscapeScenario.label>鼬族：意外的逃脫</Weazel_EscapeScenario.label>
+  <!-- EN: Kidnapped by Weazel raiders, you became the new master of four Milkbags, Weazels bred for sale, and escaped together with them.\n\nAll you have is a revolver, a knife and a few days' worth of food. Find a place to survive before the raiders come to take back their stolen goods. -->
+  <Weazel_EscapeScenario.description>你被鼬族掠奪者綁架，卻成了四名奶袋（專門培育來販售的鼬族）的新主人，並和她們一起逃了出來。\n\n你手上只有一把左輪手槍、一把刀和幾天份的食物。在掠奪者前來奪回被偷走的貨物之前，找個能活下去的地方吧。</Weazel_EscapeScenario.description>
+  <!-- EN: Weazel: An Unexpected Escape -->
+  <Weazel_EscapeScenario.scenario.name>鼬族：意外的逃脫</Weazel_EscapeScenario.scenario.name>
+  <!-- EN: Kidnapped by Weazel raiders, you became the new master of four Milkbags, Weazels bred for sale, and escaped together with them.\n\nAll you have is a revolver, a knife and a few days' worth of food. Find a place to survive before the raiders come to take back their stolen goods. -->
+  <Weazel_EscapeScenario.scenario.description>你被鼬族掠奪者綁架，卻成了四名奶袋（專門培育來販售的鼬族）的新主人，並和她們一起逃了出來。\n\n你手上只有一把左輪手槍、一把刀和幾天份的食物。在掠奪者前來奪回被偷走的貨物之前，找個能活下去的地方吧。</Weazel_EscapeScenario.scenario.description>
+  <!-- EN: One master and four Weazel Milkbags on the run from Weazel raiders. -->
+  <Weazel_EscapeScenario.scenario.summary>一名主人和四名鼬族奶袋，正在躲避鼬族掠奪者的追捕。</Weazel_EscapeScenario.scenario.summary>
+  <!-- EN: Start with one master and four Weazel Milkbags. -->
+  <Weazel_EscapeScenario.scenario.parts.ConfigurePawnsXenotypes.customSummary>開局有一名主人和四名鼬族奶袋。</Weazel_EscapeScenario.scenario.parts.ConfigurePawnsXenotypes.customSummary>
+  <!-- EN: Before you lost consciousness, you were kidnapped by Weazel raiders. When you opened your eyes again, you were locked up with other Weazels in something like a livestock pen. You soon noticed that these Weazels had barcode patterns on their bodies. It was the mark of Weazels bred for sale: Milkbags. You knew very well that to Weazels, a Milkbag is no different from livestock.\n\nYou persuaded the Milkbags by promising to become their new master. With a new master to serve, they gladly did as you said, and after many twists and turns you slipped out of the Weazels' grasp together. For the Milkbags, too, it was an unexpected escape.\n\n- - - - - - - - - - - - - -\n\nYou have escaped together with Weazels bred as livestock. The raiders will want revenge, not only because you ran, but because you dared to steal their merchandise. With nowhere left to go, only two paths remain: build a colony strong enough to hold them off, or keep running forever. There is much to do, but at your side are four Milkbags who will gladly serve you. -->
+  <Weazel_EscapeScenario.scenario.parts.GameStartDialog.text>你在失去意識之前，被鼬族掠奪者綁架了。再次睜開眼睛時，你跟其他鼬族一起被關在類似家畜圍欄的地方。你很快就注意到，這些鼬族身上都有條碼紋路。那是專門培育來販售的鼬族，也就是奶袋的標記。你很清楚，對鼬族來說，奶袋跟家畜沒有兩樣。\n\n你答應成為奶袋們的新主人，藉此說服了她們。有了可以侍奉的新主人，她們欣然照你的話做，經過一番波折，你們一起從鼬族的掌心溜了出來。對奶袋們來說，這同樣是一場意外的逃脫。\n\n--------------\n\n你和這些被當作家畜培育的鼬族一起逃了出來。掠奪者會想要報仇，不只是因為你逃跑，更是因為你竟敢偷走她們的商品。你已經無處可去，眼前只剩兩條路：建立一個強大到足以抵擋她們的殖民地，或是永遠逃亡下去。要做的事還很多，但在你身邊，有四名樂意侍奉你的奶袋。</Weazel_EscapeScenario.scenario.parts.GameStartDialog.text>
+</LanguageData>

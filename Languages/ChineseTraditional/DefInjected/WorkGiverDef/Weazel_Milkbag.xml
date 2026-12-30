@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: milk Milkbags -->
+  <Weazel_MilkMilkbag.label>替奶袋擠奶</Weazel_MilkMilkbag.label>
+  <!-- EN: milk -->
+  <Weazel_MilkMilkbag.verb>擠奶</Weazel_MilkMilkbag.verb>
+  <!-- EN: milking -->
+  <Weazel_MilkMilkbag.gerund>擠奶</Weazel_MilkMilkbag.gerund>
+</LanguageData>

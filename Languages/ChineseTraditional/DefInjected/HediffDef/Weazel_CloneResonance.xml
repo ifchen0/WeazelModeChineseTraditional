@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: clone resonance -->
+  <Weazel_CloneResonance.label>複製體共鳴</Weazel_CloneResonance.label>
+  <!-- EN: Mood and work speed change depending on how many other Weazels are in the same place.\n\n- 0: briefly alone, then isolated Weazel after 6 hours\n- 1-3: Weazels around\n- 4-9: many Weazels\n- 10 or more: a great many Weazels -->
+  <Weazel_CloneResonance.description>心情和工作速度會隨同一地點的其他鼬族數量而變化。\n\n- 0名：暫時落單，6小時後變成孤立的鼬族\n- 1-3名：身邊有鼬族\n- 4-9名：鼬族很多\n- 10名以上：鼬族非常多</Weazel_CloneResonance.description>
+  <!-- EN: isolated Weazel -->
+  <Weazel_CloneResonance.stages.0.label>孤立的鼬族</Weazel_CloneResonance.stages.0.label>
+  <!-- EN: briefly alone -->
+  <Weazel_CloneResonance.stages.1.label>暫時落單</Weazel_CloneResonance.stages.1.label>
+  <!-- EN: Weazels around -->
+  <Weazel_CloneResonance.stages.2.label>身邊有鼬族</Weazel_CloneResonance.stages.2.label>
+  <!-- EN: many Weazels -->
+  <Weazel_CloneResonance.stages.3.label>鼬族很多</Weazel_CloneResonance.stages.3.label>
+  <!-- EN: a great many Weazels -->
+  <Weazel_CloneResonance.stages.4.label>鼬族非常多</Weazel_CloneResonance.stages.4.label>
+  <!-- EN: resonant tactics -->
+  <Weazel_ResonantTactics.label>共鳴戰術</Weazel_ResonantTactics.label>
+  <!-- EN: Fights in step with nearby Weazels without any signal. The more Weazels fighting within 9 cells, the stronger the effect.\n\n- 2-4: aiming time -5%, melee hit +2, melee dodge +2\n- 5 or more: aiming time -10%, melee hit +4, melee dodge +4 -->
+  <Weazel_ResonantTactics.description>不需要任何信號，就能跟附近的鼬族配合行動、並肩作戰。9格內一起戰鬥的鼬族越多，效果越強。\n\n- 2-4名：瞄準時間-5%，近戰命中+2，近戰迴避+2\n- 5名以上：瞄準時間-10%，近戰命中+4，近戰迴避+4</Weazel_ResonantTactics.description>
+</LanguageData>

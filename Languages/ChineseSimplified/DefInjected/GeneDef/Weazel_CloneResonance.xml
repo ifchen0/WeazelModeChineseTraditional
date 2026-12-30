@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: clone resonance -->
+  <Weazel_CloneResonance.label>复制体共鸣</Weazel_CloneResonance.label>
+  <!-- EN: The more Weazels live in the same settlement, the better their mood and work speed. When they fight close together, their combat ability improves. Left alone without other Weazels for too long, they slowly fall apart.\n\nWeazels cloned from the same original and raised in the same factory feel at ease just by having each other nearby. Within the group, a Weazel never doubts who she is, and on the battlefield she fights all the more boldly beside familiar comrades. But where there is not a single other Weazel, even those obsessed with individuality suffer an anxiety they can barely endure. -->
+  <Weazel_CloneResonance.description>同一定居点里住的鼬族越多，她们的心情和工作速度就越好。彼此靠近并肩作战时，战斗能力也会提升。若身边太久没有其他鼬族，她们就会慢慢崩溃。\n\n由同一个原始个体复制、在同一座工厂长大的鼬族，只要彼此待在附近就会感到安心。身在群体之中，鼬族从不怀疑自己是谁；到了战场上，身旁有熟悉的同伴，她也会打得更加勇猛。但在连一个其他鼬族都没有的地方，就连执著于个体性的鼬族，也会陷入难以承受的不安。</Weazel_CloneResonance.description>
+</LanguageData>

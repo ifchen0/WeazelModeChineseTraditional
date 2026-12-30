@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: clone -->
+  <Weazel_Clone.label>复制体</Weazel_Clone.label>
+  <!-- EN: Weazels with this gene instinctively accept that they are just one clone among countless others. They do not grieve when a colonist dies. However, they still feel the grief that comes from relationships such as family or lovers. -->
+  <Weazel_Clone.description>拥有此基因的鼬族，会本能地接受自己只是无数复制体之一的事实。殖民者死亡时，她们不会悲伤。不过，家人或恋人等关系所带来的悲伤，她们依然会感受到。</Weazel_Clone.description>
+  <!-- EN: elite admiration -->
+  <Weazel_EliteAdmiration.label>精英憧憬</Weazel_EliteAdmiration.label>
+  <!-- EN: Weazels with this gene admire the noble Pure Snows. Their mood improves when there is a Pure Snow in their faction.\n\nHowever, if there are too many Pure Snows (5 or more), admiration turns into envy and their mood worsens. -->
+  <Weazel_EliteAdmiration.description>拥有此基因的鼬族憧憬高贵的纯雪。派系中有纯雪时，她们的心情会变好。\n\n不过，如果纯雪太多（5名以上），憧憬就会变成嫉妒，心情也会变差。</Weazel_EliteAdmiration.description>
+  <!-- EN: privilege -->
+  <Weazel_Privilege.label>特权意识</Weazel_Privilege.label>
+  <!-- EN: Weazels with this gene believe they are superior to other beings. Their mood improves when there is another Pure Snow in their faction, a peer worthy of their rank.\n\nHowever, if there are too many Pure Snows (5 or more), they feel a sense of rivalry and Pure Snows like each other less. -->
+  <Weazel_Privilege.description>拥有此基因的鼬族相信自己比其他个体优越。派系中有另一名纯雪，也就是配得上自己身份的同伴时，她们的心情会变好。\n\n不过，如果纯雪太多（5名以上），她们就会产生竞争意识，纯雪之间对彼此的好感也会降低。</Weazel_Privilege.description>
+  <!-- EN: greedy -->
+  <Weazel_Greedy.label>贪婪</Weazel_Greedy.label>
+  <!-- EN: Weazels with this gene are born with a greedy nature and have the greedy trait. They want an impressive bedroom, and their mood worsens if their bedroom is not impressive enough. -->
+  <Weazel_Greedy.description>拥有此基因的鼬族天性贪婪，并带有贪婪特性。她们想要豪华的卧室，如果卧室不够豪华，心情就会变差。</Weazel_Greedy.description>
+  <!-- EN: low fertility -->
+  <Weazel_LowFertility.label>低生育力</Weazel_LowFertility.label>
+  <!-- EN: Carriers of this gene have a lower chance of becoming pregnant or impregnating others. -->
+  <Weazel_LowFertility.description>基因拥有者受孕或使对方受孕的机率较低。</Weazel_LowFertility.description>
+  <!-- EN: implantation rejection -->
+  <Weazel_ImplantationRejection.label>着床排斥</Weazel_ImplantationRejection.label>
+  <!-- EN: The body of a carrier of this gene rejects most fertilized eggs. Even when lovin' would result in pregnancy, implantation is rejected 90% of the time and no pregnancy occurs.\n\nThis does not affect directly implanted embryos. -->
+  <Weazel_ImplantationRejection.description>基因拥有者的身体会排斥大多数受精卵。即使做爱后原本会怀孕，也有90%的机率因着床遭到排斥而不会怀孕。\n\n直接植入的胚胎不受影响。</Weazel_ImplantationRejection.description>
+  <!-- EN: milk secretion -->
+  <Weazel_MilkSecretion.label>乳汁分泌</Weazel_MilkSecretion.label>
+  <!-- EN: Carriers of this gene always produce breast milk, even without giving birth. They can breastfeed the colony's babies, and once their milk is full enough they can be milked through handling work to obtain milk.\n\nLactating does not make it harder for them to become pregnant. -->
+  <Weazel_MilkSecretion.description>基因拥有者即使没有生产，也会持续分泌母乳。她们可以替殖民地的婴儿哺乳，乳汁够满时，也可以通过驯兽工作挤奶来取得鲜奶。\n\n泌乳不会让她们更难怀孕。</Weazel_MilkSecretion.description>
+  <!-- EN: milk boost -->
+  <Weazel_MilkBoost.label>乳汁促进</Weazel_MilkBoost.label>
+  <!-- EN: Carriers of this gene produce breast milk faster. Milk fills 50% faster, and they can be milked more often.\n\nOnly works together with the milk secretion gene. -->
+  <Weazel_MilkBoost.description>基因拥有者分泌母乳的速度更快。乳汁累积速度加快50%，可以更频繁地挤奶。\n\n必须同时拥有乳汁分泌基因才有效果。</Weazel_MilkBoost.description>
+  <!-- EN: livestock instinct -->
+  <Weazel_LivestockInstinct.label>家畜本能</Weazel_LivestockInstinct.label>
+  <!-- EN: Weazels with this gene have the instinct of livestock that only feels safe when someone takes care of them.\n\nIf there are no colonists other than Milkbags in the colony, they become very anxious, as if they had lost their master. If their milk stays full for more than 7 days without being milked or breastfeeding, they feel neglected and their mood worsens. -->
+  <Weazel_LivestockInstinct.description>拥有此基因的鼬族带有家畜的本能，要有人照料才会感到安心。\n\n如果殖民地里除了奶袋以外没有其他殖民者，她们就会像失去主人一样极度不安。如果乳汁全满超过7天，却没有挤奶或哺乳，她们就会觉得自己被冷落，心情也会变差。</Weazel_LivestockInstinct.description>
+  <!-- EN: pure snow pheromone -->
+  <Weazel_PureSnowPheromone.label>纯雪信息素</Weazel_PureSnowPheromone.label>
+  <!-- EN: Weazels with this gene give off a special pheromone from their bodies. The pheromone makes others find them beautiful, planting strange feelings and breaking their focus in combat.\n\nHostile creatures within 6 cells become distracted, lowering their shooting accuracy and melee hit chance. The effect does not stack, even if several weazels with this gene are nearby.\n\nIt has no effect on mechanoids, anomaly monsters or weazels. -->
+  <Weazel_PureSnowPheromone.description>拥有此基因的鼬族，身上会散发特殊的信息素。这种信息素会让对方觉得她们很美，在心中种下异样的情感，并在战斗中扰乱对方的专注力。\n\n6格内的敌对生物会分心，射击准度和近战命中率都会降低。即使附近有好几名拥有此基因的鼬族，效果也不会叠加。\n\n对机械族、异象怪物和鼬族无效。</Weazel_PureSnowPheromone.description>
+</LanguageData>

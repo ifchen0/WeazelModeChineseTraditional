@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: isolated Weazel -->
+  <Weazel_CloneResonanceMood.stages.0.label>孤立的鼬族</Weazel_CloneResonanceMood.stages.0.label>
+  <!-- EN: No Weazels.. I'm all alone... -->
+  <Weazel_CloneResonanceMood.stages.0.description>没有鼬族……只有我一个人……</Weazel_CloneResonanceMood.stages.0.description>
+  <!-- EN: prolonged isolation -->
+  <Weazel_CloneResonanceMood.stages.1.label>长期孤立</Weazel_CloneResonanceMood.stages.1.label>
+  <!-- EN: Is anyone there? Please.. don't leave me alone.. -->
+  <Weazel_CloneResonanceMood.stages.1.description>有人在吗？拜托……不要丢下我一个人……</Weazel_CloneResonanceMood.stages.1.description>
+  <!-- EN: deep isolation -->
+  <Weazel_CloneResonanceMood.stages.2.label>深度孤立</Weazel_CloneResonanceMood.stages.2.label>
+  <!-- EN: I was... the same as who again...? -->
+  <Weazel_CloneResonanceMood.stages.2.description>我本来……是跟谁一样来着……？</Weazel_CloneResonanceMood.stages.2.description>
+  <!-- EN: many Weazels -->
+  <Weazel_CloneResonanceMood.stages.3.label>鼬族很多</Weazel_CloneResonanceMood.stages.3.label>
+  <!-- EN: We are many. We are strong. We are Weazel! -->
+  <Weazel_CloneResonanceMood.stages.3.description>我们数量众多。我们很强大。我们是鼬族！</Weazel_CloneResonanceMood.stages.3.description>
+  <!-- EN: a great many Weazels -->
+  <Weazel_CloneResonanceMood.stages.4.label>鼬族非常多</Weazel_CloneResonanceMood.stages.4.label>
+  <!-- EN: Weazels here, Weazels there. I'm a Weazel too. We are Weazel! -->
+  <Weazel_CloneResonanceMood.stages.4.description>这里也是鼬族，那里也是鼬族。我也是鼬族。我们是鼬族！</Weazel_CloneResonanceMood.stages.4.description>
+  <!-- EN: reunited with Weazels -->
+  <Weazel_CloneReunion.stages.0.label>与鼬族重逢</Weazel_CloneReunion.stages.0.label>
+  <!-- EN: I missed you! I missed you so much!! Never leave me alone again... -->
+  <Weazel_CloneReunion.stages.0.description>我好想妳们！我真的好想妳们！！再也不要丢下我一个人了……</Weazel_CloneReunion.stages.0.description>
+</LanguageData>

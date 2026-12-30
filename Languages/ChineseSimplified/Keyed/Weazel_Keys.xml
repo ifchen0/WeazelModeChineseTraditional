@@ -215,7 +215,7 @@
   <!-- EN: Wiretap success: {0} -->
   <Weazel_Wiretap_SuccessLabel>窃听成功：{0}</Weazel_Wiretap_SuccessLabel>
   <!-- EN: {PAWN_labelShort} has found a place worth raiding through the wiretap. -->
-  <Weazel_Wiretap_SuccessText>{PAWN_labelShort}透过窃听找到了一个值得掠夺的地方。</Weazel_Wiretap_SuccessText>
+  <Weazel_Wiretap_SuccessText>{PAWN_labelShort}通过窃听找到了一个值得掠夺的地方。</Weazel_Wiretap_SuccessText>
   <!-- EN: The wiretap worked, but it picked up nothing worth raiding. -->
   <Weazel_Wiretap_NothingFound>窃听顺利进行，但没有听到任何值得掠夺的情报。</Weazel_Wiretap_NothingFound>
   <!-- EN: Wiretap failed -->
@@ -231,9 +231,17 @@
   <!-- EN: High-value target found: {0} -->
   <Weazel_Wiretap_HVLabel>发现高价值目标：{0}</Weazel_Wiretap_HVLabel>
   <!-- EN: {PAWN_labelShort} has uncovered a highly valuable raid target through the wiretap! -->
-  <Weazel_Wiretap_HVText>{PAWN_labelShort}透过窃听找到了一个极具价值的掠夺目标！</Weazel_Wiretap_HVText>
+  <Weazel_Wiretap_HVText>{PAWN_labelShort}通过窃听找到了一个极具价值的掠夺目标！</Weazel_Wiretap_HVText>
   <!-- EN: Wanted boss found -->
   <Weazel_Wiretap_BossLabel>发现通缉头目</Weazel_Wiretap_BossLabel>
   <!-- EN: {PAWN_labelShort}, the wanted target uncovered by the wiretap, is guarding this place. They carry a powerful weapon, so be careful. If downed, they can be captured. -->
   <Weazel_Wiretap_BossText>窃听查到的通缉目标{PAWN_labelShort}正守在这里。对方持有强力武器，务必小心。击倒后可以将其囚犯。</Weazel_Wiretap_BossText>
+  <!-- EN: {0} muttered to themself: "{1}" -->
+  <Weazel_SelfTalkLog>{0}自言自语：“{1}”</Weazel_SelfTalkLog>
+  <!-- EN: Pursuers -->
+  <Weazel_Escape_RaidLabel>追兵</Weazel_Escape_RaidLabel>
+  <!-- EN: The XCC Raiding Battalion has tracked down you and the runaway Milkbags. They have come to take back their stolen goods and take revenge on you. -->
+  <Weazel_Escape_RaidText>XCC掠夺大队追踪到了你和逃跑的奶袋。她们要来夺回被偷走的货物，并向你报仇。</Weazel_Escape_RaidText>
+  <!-- EN: The merchant lines up Weazels with barcode patterns and says, "They eat well, do as they're told, and can be milked every day. No returns." -->
+  <Weazel_MilkbagCaravanArrival>商人让身上带有条形码纹路的鼬族排成一列，说道：“她们吃得好、听话，而且每天都能挤奶。恕不退货。”</Weazel_MilkbagCaravanArrival>
 </LanguageData>

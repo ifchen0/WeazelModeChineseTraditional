@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Weazel Raised on Legends -->
+  <Weazel_LegendRaised.title>听传说长大的鼬族</Weazel_LegendRaised.title>
+  <!-- EN: Legend-Raised -->
+  <Weazel_LegendRaised.titleShort>传说薰陶</Weazel_LegendRaised.titleShort>
+  <!-- EN: Every night before bed, [PAWN_nameDef] heard how the First-Alpha changed into her winter coat. She grew up believing her own white fur was proof of that legend. -->
+  <Weazel_LegendRaised.description>每晚睡前，[PAWN_nameDef]都会听人说起初代阿尔法换上冬毛的故事。她从小就相信，自己的一身白毛正是那个传说的证明。</Weazel_LegendRaised.description>
+  <!-- EN: Weazel Cadet Primary -->
+  <Weazel_CadetPrimary.title>鼬族候补生幼年班</Weazel_CadetPrimary.title>
+  <!-- EN: Cadet Primary -->
+  <Weazel_CadetPrimary.titleShort>候补生幼年班</Weazel_CadetPrimary.titleShort>
+  <!-- EN: White-furred children enter the cadet primary class as soon as they can walk. There, [PAWN_nameDef] learned to receive a salute before she learned to hold a gun. -->
+  <Weazel_CadetPrimary.description>白毛的孩子一学会走路，就会进入候补生幼年班。[PAWN_nameDef]在那里先学会了怎么接受敬礼，才学会怎么拿枪。</Weazel_CadetPrimary.description>
+  <!-- EN: Weazel White Baby -->
+  <Weazel_WhiteBaby.title>鼬族白色宝宝</Weazel_WhiteBaby.title>
+  <!-- EN: White Baby -->
+  <Weazel_WhiteBaby.titleShort>白色宝宝</Weazel_WhiteBaby.titleShort>
+  <!-- EN: When [PAWN_nameDef] first came out of the culture vat, the Weazels around her held their breath. From that day on, every eye followed her wherever she went. -->
+  <Weazel_WhiteBaby.description>[PAWN_nameDef]第一次离开培养槽时，周围的鼬族都屏住了呼吸。从那天起，无论她走到哪里，所有目光都跟着她。</Weazel_WhiteBaby.description>
+  <!-- EN: Weazel Pampered Child -->
+  <Weazel_PamperedChild.title>鼬族娇生惯养的孩子</Weazel_PamperedChild.title>
+  <!-- EN: Pampered -->
+  <Weazel_PamperedChild.titleShort>娇生惯养</Weazel_PamperedChild.titleShort>
+  <!-- EN: A milkbag was always at [PAWN_nameDef]'s side. Cooking and dressing were jobs for the lower castes; all she had to do was read. -->
+  <Weazel_PamperedChild.description>[PAWN_nameDef]身边随时都有一名奶袋。煮饭、穿衣是低阶级的工作，她只需要读书就好。</Weazel_PamperedChild.description>
+  <!-- EN: Weazel Range VIP -->
+  <Weazel_RangeVIP.title>鼬族靶场贵宾</Weazel_RangeVIP.title>
+  <!-- EN: Range VIP -->
+  <Weazel_RangeVIP.titleShort>靶场贵宾</Weazel_RangeVIP.titleShort>
+  <!-- EN: While the other children waited in line, [PAWN_nameDef] took the front lane of the firing range. Ammo shortages never applied to her. -->
+  <Weazel_RangeVIP.description>其他孩子还在排队时，[PAWN_nameDef]已经占好了靶场最前面的射击道。弹药短缺这种事，从来与她无关。</Weazel_RangeVIP.description>
+  <!-- EN: Weazel Duel Game -->
+  <Weazel_DuelGame.title>鼬族决斗游戏</Weazel_DuelGame.title>
+  <!-- EN: Duel Game -->
+  <Weazel_DuelGame.titleShort>决斗游戏</Weazel_DuelGame.titleShort>
+  <!-- EN: [PAWN_nameDef] sparred with wooden blades against other Pure Snow children to settle who ranked where. The loser waited on the winner for the rest of the day. -->
+  <Weazel_DuelGame.description>[PAWN_nameDef]会拿木刀跟其他纯雪孩子对打，决定谁的地位比较高。输的人当天剩下的时间都要伺候赢的人。</Weazel_DuelGame.description>
+  <!-- EN: Weazel Little Engineer -->
+  <Weazel_LittleEngineer.title>鼬族小小工程师</Weazel_LittleEngineer.title>
+  <!-- EN: Little Engineer -->
+  <Weazel_LittleEngineer.titleShort>小工程师</Weazel_LittleEngineer.titleShort>
+  <!-- EN: [PAWN_nameDef] spent her time taking broken machines apart. Getting grease on her hands was the only dirty work she never refused. -->
+  <Weazel_LittleEngineer.description>[PAWN_nameDef]总是把时间花在拆解故障的机器上。弄得满手油污，是她唯一从不拒绝的脏活。</Weazel_LittleEngineer.description>
+  <!-- EN: Weazel Beret Dreamer -->
+  <Weazel_BeretDreamer.title>鼬族贝雷帽梦想家</Weazel_BeretDreamer.title>
+  <!-- EN: Beret Dreamer -->
+  <Weazel_BeretDreamer.titleShort>贝雷帽梦想家</Weazel_BeretDreamer.titleShort>
+  <!-- EN: [PAWN_nameDef] was once caught secretly trying on an officer's beret. Instead of a scolding, she was told, 'One day it will be yours.' -->
+  <Weazel_BeretDreamer.description>[PAWN_nameDef]曾经偷戴军官的贝雷帽，被逮个正着。她没有挨骂，对方反而告诉她：“总有一天它会是妳的。”</Weazel_BeretDreamer.description>
+  <!-- EN: Weazel Pecking Order -->
+  <Weazel_PeckingOrder.title>排定地位的鼬族</Weazel_PeckingOrder.title>
+  <!-- EN: Pecking Order -->
+  <Weazel_PeckingOrder.titleShort>排定地位</Weazel_PeckingOrder.titleShort>
+  <!-- EN: Even Pure Snows of the same cycle have an order. [PAWN_nameDef] settled it with words and fists, and her batchmates learned to call on her first. -->
+  <Weazel_PeckingOrder.description>就算是同一周期的纯雪，也有地位高低。[PAWN_nameDef]靠嘴巴和拳头分出了高下，同期们也学会了有事先找她。</Weazel_PeckingOrder.description>
+  <!-- EN: Weazel Looking Down -->
+  <Weazel_LookingDown.title>目中无人的鼬族</Weazel_LookingDown.title>
+  <!-- EN: Looking Down -->
+  <Weazel_LookingDown.titleShort>目中无人</Weazel_LookingDown.titleShort>
+  <!-- EN: [PAWN_nameDef] refused to share a table with ordinary Weazel children. No one taught her that; she simply acted that way from the start. -->
+  <Weazel_LookingDown.description>[PAWN_nameDef]拒绝跟普通鼬族的孩子同桌。没有人教过她这么做，她打从一开始就是这样。</Weazel_LookingDown.description>
+  <!-- EN: Weazel AI Playmate -->
+  <Weazel_AIPlaymate.title>鼬族AI玩伴</Weazel_AIPlaymate.title>
+  <!-- EN: AI Playmate -->
+  <Weazel_AIPlaymate.titleShort>AI玩伴</Weazel_AIPlaymate.titleShort>
+  <!-- EN: [PAWN_nameDef]'s playmate was the AI built into an officer's helmet. It praised her lavishly every time she solved a problem. -->
+  <Weazel_AIPlaymate.description>[PAWN_nameDef]的玩伴是军官头盔里内建的AI。她每解开一道题目，它就会对她赞不绝口。</Weazel_AIPlaymate.description>
+  <!-- EN: Weazel Grooming Obsessed -->
+  <Weazel_GroomingObsessed.title>热衷理毛的鼬族</Weazel_GroomingObsessed.title>
+  <!-- EN: Groomer -->
+  <Weazel_GroomingObsessed.titleShort>理毛狂</Weazel_GroomingObsessed.titleShort>
+  <!-- EN: [PAWN_nameDef] brushed her fur several times a day. A single stain on her white coat was enough to ruin her whole day. -->
+  <Weazel_GroomingObsessed.description>[PAWN_nameDef]每天都要梳好几次毛。白毛上只要有一点污渍，就足以毁掉她一整天的心情。</Weazel_GroomingObsessed.description>
+  <!-- EN: Weazel Dull White -->
+  <Weazel_DullWhite.title>鼬族黯淡的白</Weazel_DullWhite.title>
+  <!-- EN: Dull White -->
+  <Weazel_DullWhite.titleShort>黯淡白毛</Weazel_DullWhite.titleShort>
+  <!-- EN: [PAWN_nameDef]'s fur is just slightly more yellow than other Pure Snows'. No one ever said it out loud, but she grew up aware of that difference every day. -->
+  <Weazel_DullWhite.description>[PAWN_nameDef]的毛只比其他纯雪稍微黄了一点点。从来没有人说出口，但她在成长过程中，每一天都意识到那点差异。</Weazel_DullWhite.description>
+  <!-- EN: Weazel Infirmary Visitor -->
+  <Weazel_InfirmaryVisitor.title>鼬族医务室常客</Weazel_InfirmaryVisitor.title>
+  <!-- EN: Infirmary Visitor -->
+  <Weazel_InfirmaryVisitor.titleShort>医务室常客</Weazel_InfirmaryVisitor.titleShort>
+  <!-- EN: [PAWN_nameDef] followed the military doctor around and watched the surgeries. When the other children ran off in fright, she stayed to the end. -->
+  <Weazel_InfirmaryVisitor.description>[PAWN_nameDef]总是跟在军医后面看手术。其他孩子都吓得跑掉的时候，她会一直留到最后。</Weazel_InfirmaryVisitor.description>
+  <!-- EN: Weazel War Room Kid -->
+  <Weazel_WarRoomKid.title>鼬族作战室小孩</Weazel_WarRoomKid.title>
+  <!-- EN: War Room Kid -->
+  <Weazel_WarRoomKid.titleShort>作战室小孩</Weazel_WarRoomKid.titleShort>
+  <!-- EN: [PAWN_nameDef] sat in a corner of the war room listening to the officers' briefings. She learned how pieces move across a map before she learned to read. -->
+  <Weazel_WarRoomKid.description>[PAWN_nameDef]会坐在作战室的角落，听军官们做简报。她还没学会认字，就先学会了棋子怎么在地图上移动。</Weazel_WarRoomKid.description>
+  <!-- EN: Weazel Envied One -->
+  <Weazel_Envied.title>遭人嫉妒的鼬族</Weazel_Envied.title>
+  <!-- EN: Envied -->
+  <Weazel_Envied.titleShort>遭嫉妒者</Weazel_Envied.titleShort>
+  <!-- EN: White fur draws envy too. Ordinary Weazel children often ganged up on [PAWN_nameDef], and every time, she fought her way out. -->
+  <Weazel_Envied.description>白毛也会招来嫉妒。普通鼬族的孩子常常联手找[PAWN_nameDef]麻烦，而她每一次都靠打架杀出重围。</Weazel_Envied.description>
+  <!-- EN: Weazel Milkbag-Nursed -->
+  <Weazel_MilkbagNursed.title>奶袋带大的鼬族</Weazel_MilkbagNursed.title>
+  <!-- EN: Milkbag-Nursed -->
+  <Weazel_MilkbagNursed.titleShort>奶袋带大</Weazel_MilkbagNursed.titleShort>
+  <!-- EN: [PAWN_nameDef] was raised by a milkbag nanny. She was taught that milkbags are beasts, yet the face she remembers when she is sick is always that nanny's. -->
+  <Weazel_MilkbagNursed.description>[PAWN_nameDef]是由奶袋保姆带大的。别人教她奶袋是畜生，但她生病时想起的，永远是那位保姆的脸。</Weazel_MilkbagNursed.description>
+  <!-- EN: Weazel Spoiled Brat -->
+  <Weazel_Spoiled.title>鼬族被宠坏的小鬼</Weazel_Spoiled.title>
+  <!-- EN: Spoiled -->
+  <Weazel_Spoiled.titleShort>被宠坏</Weazel_Spoiled.titleShort>
+  <!-- EN: [PAWN_nameDef] only had to ask to get anything she wanted. She learned rather late that some things can't be had. -->
+  <Weazel_Spoiled.description>[PAWN_nameDef]想要什么，只要开口就能得到。她很晚才明白，有些东西是得不到的。</Weazel_Spoiled.description>
+  <!-- EN: Weazel Officer's Daughter -->
+  <Weazel_OfficersDaughter.title>鼬族军官的女儿</Weazel_OfficersDaughter.title>
+  <!-- EN: Officer's Daughter -->
+  <Weazel_OfficersDaughter.titleShort>军官之女</Weazel_OfficersDaughter.titleShort>
+  <!-- EN: [PAWN_nameDef] is an officer's daughter, born rather than cloned. Her mother's rank was hers before she was even born. -->
+  <Weazel_OfficersDaughter.description>[PAWN_nameDef]是军官的女儿，不是复制出来的，而是生下来的。她还没出生，母亲的地位就已经属于她了。</Weazel_OfficersDaughter.description>
+  <!-- EN: Weazel Strategy Game -->
+  <Weazel_StrategyGame.title>鼬族战略游戏</Weazel_StrategyGame.title>
+  <!-- EN: Strategy Game -->
+  <Weazel_StrategyGame.titleShort>战略游戏</Weazel_StrategyGame.titleShort>
+  <!-- EN: [PAWN_nameDef] loved moving soldiers around a game board. Whoever she played against, she never hesitated to sacrifice her own pieces. -->
+  <Weazel_StrategyGame.description>[PAWN_nameDef]喜欢在棋盘上调动士兵。不管跟谁对战，她都毫不犹豫地牺牲自己的棋子。</Weazel_StrategyGame.description>
+  <!-- EN: Weazel Parade Bearer -->
+  <Weazel_ParadeBearer.title>鼬族游行掌旗手</Weazel_ParadeBearer.title>
+  <!-- EN: Flag Bearer -->
+  <Weazel_ParadeBearer.titleShort>掌旗手</Weazel_ParadeBearer.titleShort>
+  <!-- EN: [PAWN_nameDef] was chosen to carry the flag at a raid party's send-off. Her white fur against the red banner stayed in many Weazels' memories. -->
+  <Weazel_ParadeBearer.description>[PAWN_nameDef]被选为掠夺队出征仪式的掌旗手。红色旗帜映衬着她的白毛，那幅景象一直留在许多鼬族的记忆里。</Weazel_ParadeBearer.description>
+  <!-- EN: Weazel First Hunt -->
+  <Weazel_FirstHunt.title>鼬族初次狩猎</Weazel_FirstHunt.title>
+  <!-- EN: First Hunt -->
+  <Weazel_FirstHunt.titleShort>初次狩猎</Weazel_FirstHunt.titleShort>
+  <!-- EN: [PAWN_nameDef] joined her first hunt at a young age. Her very first shot went straight through the beast's heart. -->
+  <Weazel_FirstHunt.description>[PAWN_nameDef]年纪还小时就参加了第一次狩猎。她开的第一枪，就笔直射穿了野兽的心脏。</Weazel_FirstHunt.description>
+  <!-- EN: Weazel Top Cadet -->
+  <Weazel_TopCadet.title>鼬族首席候补生</Weazel_TopCadet.title>
+  <!-- EN: Top Cadet -->
+  <Weazel_TopCadet.titleShort>首席候补生</Weazel_TopCadet.titleShort>
+  <!-- EN: [PAWN_nameDef] finished the cadet primary class at the top. Asked how far ahead of second place she was, she only said, 'Not worth comparing.' -->
+  <Weazel_TopCadet.description>[PAWN_nameDef]以第一名的成绩从候补生幼年班毕业。有人问她领先第二名多少，她只说：“没有比较的价值。”</Weazel_TopCadet.description>
+  <!-- EN: Weazel Hidden Albino -->
+  <Weazel_HiddenAlbino.title>鼬族隐藏的白化个体</Weazel_HiddenAlbino.title>
+  <!-- EN: Hidden Albino -->
+  <Weazel_HiddenAlbino.titleShort>隐藏白化个体</Weazel_HiddenAlbino.titleShort>
+  <!-- EN: [PAWN_nameDef] was born white in a low-caste district. Afraid her child would be taken away, the Weazel who bore her hid her fur under charcoal. -->
+  <Weazel_HiddenAlbino.description>[PAWN_nameDef]在低阶级地区出生，生来就是一身白毛。生下她的鼬族害怕孩子被带走，便用炭灰遮住了她的毛色。</Weazel_HiddenAlbino.description>
+  <!-- EN: Weazel Raid Officer -->
+  <Weazel_RaidOfficer.title>鼬族掠夺队军官</Weazel_RaidOfficer.title>
+  <!-- EN: Raid Officer -->
+  <Weazel_RaidOfficer.titleShort>掠夺队军官</Weazel_RaidOfficer.titleShort>
+  <!-- EN: [PAWN_nameDef] was an officer who led a raid party. At a single word from her, dozens of Weazels charged through a trade ship's bulkheads. -->
+  <Weazel_RaidOfficer.description>[PAWN_nameDef]是率领掠夺队的军官。只要她一声令下，数十名鼬族就会冲破贸易船的舱壁。</Weazel_RaidOfficer.description>
+  <!-- EN: Weazel Stoat Wearer -->
+  <Weazel_StoatWearer.title>鼬族短尾鼬装甲兵</Weazel_StoatWearer.title>
+  <!-- EN: Stoat Wearer -->
+  <Weazel_StoatWearer.titleShort>短尾鼬装甲兵</Weazel_StoatWearer.titleShort>
+  <!-- EN: [PAWN_nameDef] was an elite granted Stoat power armor. The AI in her helmet whispered praise in her ear every time she dropped an enemy. -->
+  <Weazel_StoatWearer.description>[PAWN_nameDef]是获配短尾鼬动力装甲的精英。她每撂倒一个敌人，头盔里的AI就会在她耳边低声称赞。</Weazel_StoatWearer.description>
+  <!-- EN: Weazel Ratel Berserker -->
+  <Weazel_RatelBerserker.title>鼬族蜜獾狂战士</Weazel_RatelBerserker.title>
+  <!-- EN: Ratel Berserker -->
+  <Weazel_RatelBerserker.titleShort>蜜獾狂战士</Weazel_RatelBerserker.titleShort>
+  <!-- EN: Even with her white fur soaked in blood, [PAWN_nameDef] never stopped. Command called her a lunatic and handed her Ratel power armor anyway. -->
+  <Weazel_RatelBerserker.description>即使白毛浸满了鲜血，[PAWN_nameDef]也从不停下。司令部说她是疯子，却还是把蜜獾动力装甲交给了她。</Weazel_RatelBerserker.description>
+  <!-- EN: Weazel Captain -->
+  <Weazel_Captain.title>鼬族船长</Weazel_Captain.title>
+  <!-- EN: Captain -->
+  <Weazel_Captain.titleShort>船长</Weazel_Captain.titleShort>
+  <!-- EN: [PAWN_nameDef] captained a small raider ship. Something on the ship was always broken, but her bridge was always spotless. -->
+  <Weazel_Captain.description>[PAWN_nameDef]是一艘小型掠夺船的船长。船上总有东西是坏的，但她的舰桥永远一尘不染。</Weazel_Captain.description>
+  <!-- EN: Weazel Factory Overseer -->
+  <Weazel_FactoryOverseer.title>鼬族工厂监督官</Weazel_FactoryOverseer.title>
+  <!-- EN: Overseer -->
+  <Weazel_FactoryOverseer.titleShort>监督官</Weazel_FactoryOverseer.titleShort>
+  <!-- EN: [PAWN_nameDef] managed the factory's culture schedule. Which units became soldiers and which became milkbags was decided by her signature alone. -->
+  <Weazel_FactoryOverseer.description>[PAWN_nameDef]负责管理工厂的培养排程。哪些个体会成为士兵、哪些会成为奶袋，全凭她的签名决定。</Weazel_FactoryOverseer.description>
+  <!-- EN: Weazel Gene Engineer -->
+  <Weazel_GeneEngineer.title>鼬族基因工程师</Weazel_GeneEngineer.title>
+  <!-- EN: Gene Engineer -->
+  <Weazel_GeneEngineer.titleShort>基因工程师</Weazel_GeneEngineer.titleShort>
+  <!-- EN: [PAWN_nameDef] was a geneticist who studied the Weazel factor. She devoted her life to finding a way to culture more Pure Snows, and never found it. -->
+  <Weazel_GeneEngineer.description>[PAWN_nameDef]是研究鼬族因子的遗传学家。她毕生都在寻找培养更多纯雪的方法，却始终没有找到。</Weazel_GeneEngineer.description>
+  <!-- EN: Weazel Envoy -->
+  <Weazel_Envoy.title>鼬族使节</Weazel_Envoy.title>
+  <!-- EN: Envoy -->
+  <Weazel_Envoy.titleShort>使节</Weazel_Envoy.titleShort>
+  <!-- EN: [PAWN_nameDef] was an envoy sent to negotiate with other factions. Those who faced her found themselves giving ground without ever being able to explain why. -->
+  <Weazel_Envoy.description>[PAWN_nameDef]是派去跟其他派系谈判的使节。跟她面对面的人，总会不知不觉地让步，事后却说不出为什么。</Weazel_Envoy.description>
+  <!-- EN: Weazel Refinement Overseer -->
+  <Weazel_RefinementOverseer.title>鼬族改良设施监督官</Weazel_RefinementOverseer.title>
+  <!-- EN: Refinement Overseer -->
+  <Weazel_RefinementOverseer.titleShort>改良监督官</Weazel_RefinementOverseer.titleShort>
+  <!-- EN: [PAWN_nameDef] oversaw a male refinement facility. To her, subjects were numbers, not names, and a failed number was simply erased from the records. -->
+  <Weazel_RefinementOverseer.description>[PAWN_nameDef]负责监督一座雄性改良设施。对她来说，实验体只是编号，不是名字，失败的编号只要从纪录上抹掉就好。</Weazel_RefinementOverseer.description>
+  <!-- EN: Weazel Inspector -->
+  <Weazel_Inspector.title>鼬族监察官</Weazel_Inspector.title>
+  <!-- EN: Inspector -->
+  <Weazel_Inspector.titleShort>监察官</Weazel_Inspector.titleShort>
+  <!-- EN: [PAWN_nameDef] was an inspector who policed discipline within the Weazel ranks. When she walked into a room, ordinary Weazels stopped talking and checked their gear. -->
+  <Weazel_Inspector.description>[PAWN_nameDef]是负责整顿鼬族军纪的监察官。只要她一走进房间，普通鼬族就会停止交谈，检查自己的装备。</Weazel_Inspector.description>
+  <!-- EN: Weazel Show Judge -->
+  <Weazel_ShowJudge.title>鼬族品评会评审</Weazel_ShowJudge.title>
+  <!-- EN: Show Judge -->
+  <Weazel_ShowJudge.titleShort>评审</Weazel_ShowJudge.titleShort>
+  <!-- EN: [PAWN_nameDef] judged the shows that graded milkbags and essence. One word from her could double a product's price, or halve it. -->
+  <Weazel_ShowJudge.description>[PAWN_nameDef]在评定奶袋和精华等级的品评会上担任评审。她一句话就能让商品价格翻倍，也能让它砍半。</Weazel_ShowJudge.description>
+  <!-- EN: Weazel Hunting Noble -->
+  <Weazel_HuntingNoble.title>鼬族狩猎贵族</Weazel_HuntingNoble.title>
+  <!-- EN: Hunting Noble -->
+  <Weazel_HuntingNoble.titleShort>狩猎贵族</Weazel_HuntingNoble.titleShort>
+  <!-- EN: For [PAWN_nameDef], hunting males was a hobby, not a duty. She chased only the strongest and kept a proud tally of every male she caught. -->
+  <Weazel_HuntingNoble.description>对[PAWN_nameDef]来说，猎捕雄性是兴趣，不是任务。她只追最强壮的，还得意地记录着自己抓到的每一个雄性。</Weazel_HuntingNoble.description>
+  <!-- EN: Weazel Strategy Staff -->
+  <Weazel_StrategyStaff.title>鼬族作战参谋</Weazel_StrategyStaff.title>
+  <!-- EN: Strategist -->
+  <Weazel_StrategyStaff.titleShort>参谋</Weazel_StrategyStaff.titleShort>
+  <!-- EN: [PAWN_nameDef] was a staff officer who planned raids. She still carries every trade route she has ever seen in her head. -->
+  <Weazel_StrategyStaff.description>[PAWN_nameDef]是负责策划掠夺的参谋军官。她见过的每一条贸易路线，至今都还记在脑海里。</Weazel_StrategyStaff.description>
+  <!-- EN: Weazel Switch Candidate -->
+  <Weazel_SwitchCandidate.title>鼬族按钮候选人</Weazel_SwitchCandidate.title>
+  <!-- EN: Switch Candidate -->
+  <Weazel_SwitchCandidate.titleShort>按钮候选人</Weazel_SwitchCandidate.titleShort>
+  <!-- EN: [PAWN_nameDef] came within a step of earning the right to press the factory's cloning switch. With that last step still ahead of her, she is here now. -->
+  <Weazel_SwitchCandidate.description>[PAWN_nameDef]只差一步，就能获得按下工厂复制开关的权利。那最后一步还没跨过，她却已经来到了这里。</Weazel_SwitchCandidate.description>
+  <!-- EN: Weazel Fallen Noble -->
+  <Weazel_FallenNoble.title>鼬族没落贵族</Weazel_FallenNoble.title>
+  <!-- EN: Fallen Noble -->
+  <Weazel_FallenNoble.titleShort>没落贵族</Weazel_FallenNoble.titleShort>
+  <!-- EN: Blamed for a failed operation, [PAWN_nameDef] was stripped of her rank and her beret. They couldn't take her white fur, but no Weazel bows at the sight of it anymore. -->
+  <Weazel_FallenNoble.description>[PAWN_nameDef]因为一次行动失败而扛下责任，被剥夺了地位和贝雷帽。他们夺不走她的白毛，但再也没有鼬族会为此低头。</Weazel_FallenNoble.description>
+  <!-- EN: Weazel Fabric Appraiser -->
+  <Weazel_FabricAppraiser.title>鼬族布料鉴定师</Weazel_FabricAppraiser.title>
+  <!-- EN: Fabric Appraiser -->
+  <Weazel_FabricAppraiser.titleShort>布料鉴定师</Weazel_FabricAppraiser.titleShort>
+  <!-- EN: [PAWN_nameDef] graded essence-synth silk. A single stroke of her fingertips told her exactly which essence it was woven from. -->
+  <Weazel_FabricAppraiser.description>[PAWN_nameDef]负责替精华合成丝绸评定等级。指尖轻轻一抚，她就能说出这块布是用哪种精华织成的。</Weazel_FabricAppraiser.description>
+  <!-- EN: Weazel Milkbag Owner -->
+  <Weazel_MilkbagOwner.title>鼬族奶袋饲主</Weazel_MilkbagOwner.title>
+  <!-- EN: Milkbag Owner -->
+  <Weazel_MilkbagOwner.titleShort>奶袋饲主</Weazel_MilkbagOwner.titleShort>
+  <!-- EN: [PAWN_nameDef] lived with a household of milkbags. She has never cooked a meal for herself, and has never thought she needed to. -->
+  <Weazel_MilkbagOwner.description>[PAWN_nameDef]家里养着一群奶袋。她从来没有自己煮过一顿饭，也从来不觉得有这个必要。</Weazel_MilkbagOwner.description>
+  <!-- EN: Weazel Officer Instructor -->
+  <Weazel_OfficerInstructor.title>鼬族军官教官</Weazel_OfficerInstructor.title>
+  <!-- EN: Officer Instructor -->
+  <Weazel_OfficerInstructor.titleShort>军官教官</Weazel_OfficerInstructor.titleShort>
+  <!-- EN: [PAWN_nameDef] trained the next generation of Pure Snows. She always told her students, 'Never show weakness in front of the lower castes.' -->
+  <Weazel_OfficerInstructor.description>[PAWN_nameDef]负责训练下一代的纯雪。她总是告诉学生：“绝对不要在低阶级面前示弱。”</Weazel_OfficerInstructor.description>
+  <!-- EN: Weazel Intelligence Officer -->
+  <Weazel_IntelOfficer.title>鼬族情报军官</Weazel_IntelOfficer.title>
+  <!-- EN: Intel Officer -->
+  <Weazel_IntelOfficer.titleShort>情报军官</Weazel_IntelOfficer.titleShort>
+  <!-- EN: Every intercept the wiretappers gathered landed on [PAWN_nameDef]'s desk. Her job was to pick which trade ship to hit. -->
+  <Weazel_IntelOfficer.description>窃听员搜集到的每一份截听纪录，都会送到[PAWN_nameDef]的桌上。她的工作就是挑选要对哪艘贸易船下手。</Weazel_IntelOfficer.description>
+  <!-- EN: Weazel Heavy Weapons Officer -->
+  <Weazel_HeavyWeaponsOfficer.title>鼬族重武器军官</Weazel_HeavyWeaponsOfficer.title>
+  <!-- EN: Heavy Officer -->
+  <Weazel_HeavyWeaponsOfficer.titleShort>重武器军官</Weazel_HeavyWeaponsOfficer.titleShort>
+  <!-- EN: [PAWN_nameDef] commanded a heavy weapons unit in Wolverine armor. Not one of her subordinates has ever said the word 'Thicc' in front of her. -->
+  <Weazel_HeavyWeaponsOfficer.description>[PAWN_nameDef]身穿狼獾装甲，指挥一支重武器部队。她的部下从来没有一个敢在她面前说出“肉感”这两个字。</Weazel_HeavyWeaponsOfficer.description>
+  <!-- EN: Weazel Duel Champion -->
+  <Weazel_DuelChampion.title>鼬族决斗冠军</Weazel_DuelChampion.title>
+  <!-- EN: Duel Champion -->
+  <Weazel_DuelChampion.titleShort>决斗冠军</Weazel_DuelChampion.titleShort>
+  <!-- EN: Disputes between Pure Snows are settled by duel. [PAWN_nameDef] never lost one, and made plenty of enemies for it. -->
+  <Weazel_DuelChampion.description>纯雪之间的争端靠决斗来解决。[PAWN_nameDef]从来没有输过，也因此树敌无数。</Weazel_DuelChampion.description>
+  <!-- EN: Weazel Banquet Host -->
+  <Weazel_BanquetHost.title>鼬族宴会主人</Weazel_BanquetHost.title>
+  <!-- EN: Banquet Host -->
+  <Weazel_BanquetHost.titleShort>宴会主人</Weazel_BanquetHost.titleShort>
+  <!-- EN: High-ranking Weazels lined up for [PAWN_nameDef]'s banquets. A single remark from her across the hall could reshuffle the pecking order. -->
+  <Weazel_BanquetHost.description>高阶鼬族们排着队要参加[PAWN_nameDef]的宴会。她在宴会厅另一头随口一句话，就可能让地位重新洗牌。</Weazel_BanquetHost.description>
+  <!-- EN: Weazel Defeated Officer -->
+  <Weazel_DefeatedOfficer.title>鼬族战败的军官</Weazel_DefeatedOfficer.title>
+  <!-- EN: Defeated Officer -->
+  <Weazel_DefeatedOfficer.titleShort>战败军官</Weazel_DefeatedOfficer.titleShort>
+  <!-- EN: [PAWN_nameDef] once lost a duel to an ordinary Weazel. She has trained harder than anyone since, but she has never forgotten that Weazel's face. -->
+  <Weazel_DefeatedOfficer.description>[PAWN_nameDef]曾在决斗中输给一名普通鼬族。从那以后，她训练得比谁都勤，却始终忘不了那名鼬族的脸。</Weazel_DefeatedOfficer.description>
+  <!-- EN: Weazel Officers' Physician -->
+  <Weazel_OfficersPhysician.title>鼬族军官专属医师</Weazel_OfficersPhysician.title>
+  <!-- EN: Officers' Physician -->
+  <Weazel_OfficersPhysician.titleShort>军官医师</Weazel_OfficersPhysician.titleShort>
+  <!-- EN: [PAWN_nameDef] was a physician who treated officers only. When an ordinary Weazel asked for treatment, she wrote her name at the bottom of the waiting list. -->
+  <Weazel_OfficersPhysician.description>[PAWN_nameDef]是只替军官看病的医师。普通鼬族来求诊时，她就把对方的名字写在候诊名单的最底下。</Weazel_OfficersPhysician.description>
+  <!-- EN: Weazel Trophy Collector -->
+  <Weazel_TrophyCollector.title>鼬族战利品收藏家</Weazel_TrophyCollector.title>
+  <!-- EN: Trophy Collector -->
+  <Weazel_TrophyCollector.titleShort>战利品收藏家</Weazel_TrophyCollector.titleShort>
+  <!-- EN: [PAWN_nameDef]'s quarters are packed with spoils from her raids. She remembers the story behind every piece and has never given a single one away. -->
+  <Weazel_TrophyCollector.description>[PAWN_nameDef]的住处塞满了掠夺得来的战利品。每一件背后的故事她都记得，而且从来没有送出过任何一件。</Weazel_TrophyCollector.description>
+  <!-- EN: Weazel Pheromone Negotiator -->
+  <Weazel_PheromoneNegotiator.title>鼬族信息素谈判官</Weazel_PheromoneNegotiator.title>
+  <!-- EN: Negotiator -->
+  <Weazel_PheromoneNegotiator.titleShort>谈判官</Weazel_PheromoneNegotiator.titleShort>
+  <!-- EN: [PAWN_nameDef] knew how to use the pheromones her body gives off as a weapon. Her counterparts signed bad deals simply because she looked so beautiful to them. -->
+  <Weazel_PheromoneNegotiator.description>[PAWN_nameDef]懂得把自己身上散发的信息素当成武器。谈判对手会签下不利的合约，只因为在他们眼中她实在太美了。</Weazel_PheromoneNegotiator.description>
+</LanguageData>
